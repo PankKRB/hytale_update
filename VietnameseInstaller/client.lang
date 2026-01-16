@@ -1,0 +1,2260 @@
+# === assetEditor ===
+assetEditor.mainMenu.connection.connecting = Đang kết nối tới máy chủ...
+assetEditor.mainMenu.connection.authenticating = Đang xác thực...
+assetEditor.mainMenu.title = Mở Trình Chỉnh Sửa
+assetEditor.mainMenu.cosmeticsEditor = Trang Phục
+assetEditor.mainMenu.servers = Máy Chủ
+assetEditor.mainMenu.disconnectionContainer.title = Ngắt kết nối từ máy chủ!
+assetEditor.mainMenu.disconnectionContainer.reconnect = Kết Nối Lại
+assetEditor.mainMenu.connection.error.failedAuthentication = Xác thực với máy chủ thất bại
+assetEditor.mainMenu.connection.error.failedToEstablishConnection = Lỗi kết nối tới máy chủ
+assetEditor.mainMenu.settingsButton = Cài Đặt
+
+assetEditor.settings.title = Cài Đặt
+
+assetEditor.settings.setting.diagnosticMode = Chế Độ Chẩn Đoán
+assetEditor.settings.setting.useSystemLanguage = Dùng Ngôn Ngữ Hệ Thống
+assetEditor.settings.setting.language = Ngôn Ngữ
+assetEditor.settings.setting.fullscreen = Toàn Màn Hình
+assetEditor.settings.setting.exportPath = Thư Mục Xuất
+assetEditor.settings.setting.exportPath.dialogTitle = Chọn Thư Mục Xuất
+assetEditor.settings.setting.exportPath.dialogConfirmationButton = Chọn làm Thư Mục Xuất
+
+assetEditor.mainMenu.errors.failedToSaveServerList = Không thể lưu danh sách máy chủ
+
+assetEditor.mainMenu.serverModal.titleAdd = Thêm Máy Chủ
+assetEditor.mainMenu.serverModal.titleEdit = Sửa Máy Chủ
+assetEditor.mainMenu.serverModal.errors.enterName = Vui lòng nhập tên
+assetEditor.mainMenu.serverModal.errors.enterHostname = Vui lòng nhập hostname
+assetEditor.mainMenu.serverModal.errors.nameAlreadyInUse = Tên này đã được sử dụng.
+
+assetEditor.mainMenu.removeServerModal.title = Xóa máy chủ "{serverName}" khỏi danh sách?
+
+assetEditor.ipcServerConfirmation.title = Kết Nối Tới Máy Chủ?
+assetEditor.ipcServerConfirmation.description = Bạn có muốn ngắt kết nối khỏi máy chủ hiện tại và kết nối tới "{serverName}"?
+
+assetEditor.assetBrowser.searchAssetsPlaceholder = Tìm Kiếm Asset
+assetEditor.assetBrowser.findAsset = Tìm Asset
+assetEditor.assetBrowser.delete = Xóa
+assetEditor.assetBrowser.rename = Đổi Tên
+assetEditor.assetBrowser.duplicate = Nhân Bản
+assetEditor.assetBrowser.findInFolder = Tìm trong Thư Mục
+assetEditor.assetBrowser.copyPath = Sao Chép Đường Dẫn
+assetEditor.assetBrowser.showInFinder = Hiện trong Finder
+assetEditor.assetBrowser.showInExplorer = Hiện trong Explorer
+assetEditor.assetBrowser.createInFolder = Tạo {assetType} trong Thư Mục
+assetEditor.assetBrowser.createAssetInFolder = Tạo asset trong Thư Mục
+assetEditor.assetBrowser.createFolder = Tạo Thư Mục
+assetEditor.assetBrowser.create = Tạo {assetType}
+assetEditor.assetBrowser.tabs.cosmetics = Trang Phục
+assetEditor.assetBrowser.tabs.server = Máy Chủ
+assetEditor.assetBrowser.tabs.common = Chung
+assetEditor.assetBrowser.tooltips.collapseAll = Thu gọn tất cả thư mục
+assetEditor.assetBrowser.tooltips.createNewAsset = Tạo asset mới
+assetEditor.assetBrowser.tooltips.filter = Bộ Lọc
+assetEditor.assetBrowser.export = Xuất Asset
+assetEditor.assetBrowser.exportAndDiscard = Xuất Asset & Hủy Bỏ
+assetEditor.assetBrowser.discard = Hủy Thay Đổi
+
+assetEditor.changeConfirmationModal.title = Yêu cầu xác nhận
+assetEditor.changeConfirmationModal.text = Thay đổi giá trị này sẽ xóa một số thuộc tính hiện có.
+
+assetEditor.assetReferenceOrInlineEditor.useExisting = Tham Chiếu Có Sẵn
+assetEditor.assetReferenceOrInlineEditor.createEmbedded = Tạo Nhúng
+assetEditor.assetReferenceOrInlineEditor.reference = Tham chiếu tới {assetType}
+
+assetEditor.assetDropdownEditor.openAssetTooltip = Mở asset trong tab mới
+assetEditor.assetDropdownEditor.createAssetTooltip = Tạo và gán {assetType} mới
+
+assetEditor.listEditor.empty = Danh sách trống
+assetEditor.listEditor.header = {count} Mục Danh Sách
+assetEditor.mapEditor.empty = Bản đồ trống
+assetEditor.mapEditor.header = {count} Mục Bản Đồ
+
+assetEditor.jsonObjectEditor.json = JSON
+assetEditor.jsonObjectEditor.jsonParseError = JSON: Phân tích thất bại
+
+assetEditor.changelogModal.newVersion = Mới
+assetEditor.changelogModal.title = Có gì mới
+
+assetEditor.backends.local = Đang Sửa: Asset Cục Bộ
+assetEditor.backends.server = Đang Sửa: Asset Máy Chủ
+assetEditor.backends.tooltip = Nhấn để mở thư mục xuất
+
+assetEditor.mode.editor = Trình Chỉnh Sửa
+assetEditor.mode.source = Mã Nguồn
+
+assetEditor.editor.searchProperties = Tìm Thuộc Tính
+
+assetEditor.property.title = Thuộc tính "{name}"
+assetEditor.property.remove = Gỡ Bỏ
+assetEditor.property.renameKey = Đổi Tên Khóa
+assetEditor.property.moveDown = Chuyển Xuống
+assetEditor.property.moveUp = Chuyển Lên
+assetEditor.property.createEmbeddedAsset = Chuyển thành Asset Nhúng
+assetEditor.property.createDedicatedAsset = Chuyển thành Asset Riêng
+assetEditor.property.collapseAllEntries = Thu Gọn Tất Cả
+assetEditor.property.uncollapseAllEntries = Mở Rộng Tất Cả
+assetEditor.property.openAssetInNewTab = Mở Asset trong Tab mới
+assetEditor.property.copyAndReferenceAsset = Sao Chép và Tham Chiếu Asset
+assetEditor.property.createAndReferenceAsset = Tạo và Tham Chiếu Asset
+assetEditor.property.insertSiblingBefore = Chèn Mục Trước
+assetEditor.property.insertSiblingAfter = Chèn Mục Sau
+assetEditor.property.list = Danh Sách
+assetEditor.property.map = Bản Đồ
+assetEditor.property.copyValue = Sao Chép Giá Trị
+assetEditor.property.pasteValue = Dán Giá Trị
+assetEditor.property.map.insertLabel = Chèn
+assetEditor.property.errors.keyAlreadyExists = Khóa này đã được sử dụng
+
+assetEditor.property.tooltip.arrayItem = Chỉ số: {index}
+assetEditor.property.tooltip.mapItem = Khóa: {key}
+assetEditor.property.tooltip.inheritedProperty = Thừa kế từ {asset} => {value}
+assetEditor.property.tooltip.listEntries = {count} Mục Danh Sách
+assetEditor.property.tooltip.objectEntries = {count} Mục Đối Tượng
+
+assetEditor.configEditor.button.collapseAll = Thu Gọn Tất Cả
+assetEditor.configEditor.button.expandAll = Mở Rộng Tất Cả
+assetEditor.configEditor.button.showDefinedProperties = Chuyển đổi: Chỉ hiện thuộc tính đã định nghĩa
+assetEditor.configEditor.button.quickInspect = Kiểm Tra Nhanh
+
+assetEditor.sourceEditor.apply = Áp Dụng Thay Đổi
+assetEditor.sourceEditor.discard = Hủy Thay Đổi
+assetEditor.sourceEditor.unsavedChangesModal.title = Thay Đổi Chưa Lưu
+assetEditor.sourceEditor.unsavedChangesModal.text = Có thay đổi chưa lưu trong trình sửa mã. Bạn có chắc chắn muốn tiếp tục?
+assetEditor.sourceEditor.unsavedChangesModal.discardChanges = Hủy Thay Đổi
+
+assetEditor.assetSelector.findAsset = Tìm Asset...
+
+assetEditor.fileSelector.placeholder = Chọn Tệp
+assetEditor.fileSelector.filesSelected = {count} Tệp Đã Chọn
+assetEditor.fileSelector.findFile = Tìm Tệp...
+assetEditor.fileSelector.createDirectory = Tạo Thư Mục
+assetEditor.fileSelector.newDirectoryNamePlaceholder = Tên Thư Mục Mới...
+
+assetEditor.timelineEditor.insertAt = Chèn giá trị tại {hour}
+assetEditor.timelineEditor.updateAt = Giờ: {hour}\n\
+\n\
+Chuột phải để xóa
+
+assetEditor.modal.applyChangesLocally = Đồng thời áp dụng thay đổi cục bộ
+
+assetEditor.deleteAssetModal.title = Xóa Asset?
+assetEditor.deleteAssetModal.text = Bạn có chắc chắn muốn xóa "{assetId}"?
+assetEditor.deleteAssetModal.confirmButton = Xóa
+
+assetEditor.deleteDirectoryModal.title = Xóa Thư Mục?
+assetEditor.deleteDirectoryModal.text = Bạn có chắc chắn muốn xóa "{path}"?
+assetEditor.deleteDirectoryModal.confirmButton = Xóa
+
+assetEditor.keyModal.renameTitle = Đổi Tên Khóa
+assetEditor.keyModal.insertTitle = Chèn Khóa
+assetEditor.keyModal.renameButton = Đổi Tên
+assetEditor.keyModal.insertButton = Chèn
+assetEditor.keyModal.errors.existingKey = Một mục với khóa này đã tồn tại!
+assetEditor.keyModal.errors.invalidProperty = Thuộc tính không hợp lệ
+assetEditor.keyModal.errors.fieldEmpty = Vui lòng nhập khóa mới!
+
+assetEditor.iconExporterModal.export = Lưu Biểu Tượng
+assetEditor.iconExporterModal.reset = Về Mặc Định
+assetEditor.iconExporterModal.previewZoom = Zoom Xem Trước
+assetEditor.iconExporterModal.rotationX = Xoay X
+assetEditor.iconExporterModal.rotationY = Xoay Y
+assetEditor.iconExporterModal.rotationZ = Xoay Z
+assetEditor.iconExporterModal.translationX = Vị Trí X
+assetEditor.iconExporterModal.translationY = Vị Trí Y
+assetEditor.iconExporterModal.scale = Tỉ Lệ
+assetEditor.iconExporterModal.errors.invalidConfig = Mục này chưa được thiết lập đúng để xem trước
+
+assetEditor.renameModal.titleAsset = Đổi Tên Asset
+assetEditor.renameModal.titleFolder = Đổi Tên Thư Mục
+assetEditor.renameModal.renameButton = Đổi Tên
+assetEditor.renameModal.newId = ID Mới
+assetEditor.renameModal.newName = Tên Mới
+assetEditor.renameModal.errors.invalidId = Vui lòng nhập ID hợp lệ. ID chỉ chứa chữ cái, số và dấu gạch dưới (_).
+assetEditor.renameModal.warning = Cảnh báo: Đổi tên asset sẽ không tự động cập nhật tham chiếu trong các file JSON khác. Hành động này có thể làm hỏng các asset khác.
+
+assetEditor.idValidation.empty = ID không được để trống
+assetEditor.idValidation.minLength = ID phải có ít nhất {count} ký tự
+assetEditor.idValidation.maxLength = ID không được quá {count} ký tự
+assetEditor.idValidation.onlyLettersAndDigits = ID chỉ được chứa chữ cái và số
+assetEditor.idValidation.firstUppercase = Chữ cái đầu tiên của ID hoặc sau dấu gạch dưới phải viết hoa
+assetEditor.idValidation.firstLetter = Ký tự đầu tiên của ID hoặc sau dấu gạch dưới phải là chữ cái
+assetEditor.idValidation.underscoreEmpty = ID không được bắt đầu hoặc kết thúc bằng dấu gạch dưới, và không được có 2 dấu gạch dưới liền nhau
+
+assetEditor.createAssetModal.title = Tạo asset {assetType} mới
+assetEditor.createAssetModal.assetPack = Gói Asset
+assetEditor.createAssetModal.assetType = Loại Asset
+assetEditor.createAssetModal.folder = Thư Mục
+assetEditor.createAssetModal.assetId = ID Asset Duy Nhất
+assetEditor.createAssetModal.assetIdHelp = Ký tự cho phép: A-Z 0-9 _\
+Ví dụ: Wood_Ash_Roots, Zone3_Cloudy_Medium, Battleaxe_Swing_Left
+assetEditor.createAssetModal.copyAsset = Sao Chép Asset
+assetEditor.createAssetModal.tab.properties = Thuộc Tính
+assetEditor.createAssetModal.tab.source = Mã Nguồn
+assetEditor.createAssetModal.createButton = Tạo
+assetEditor.createAssetModal.assetPackDropdown.noEntries = Tạo Gói Asset mới trước
+assetEditor.createAssetModal.errors.existingId = Một asset với ID này đã tồn tại!
+assetEditor.createAssetModal.errors.invalidAssetType = Loại asset không hợp lệ
+assetEditor.createAssetModal.errors.noAssetPackSelected = Phải chọn một gói asset để tạo asset trong đó
+
+assetEditor.exportModal.title = Asset Đã Sửa Gần Đây
+assetEditor.exportModal.deselectAllButton = Bỏ Chọn Tất Cả
+assetEditor.exportModal.selectAllButton = Chọn Tất Cả
+assetEditor.exportModal.exportButton = Xuất Lựa Chọn
+assetEditor.exportModal.launcherAssetsWarning = Không thể xuất asset khi đang dùng asset từ launcher!
+assetEditor.exportModal.discardChangesModal.title = Hủy Thay Đổi?
+assetEditor.exportModal.discardChangesModal.text = Hủy thay đổi của {assetId} ({assetType})
+assetEditor.exportModal.discardChangesModal.confirmButton = Hủy Thay Đổi
+assetEditor.exportModal.discardChangesCheckBox = Hủy thay đổi trên server sau khi xuất
+assetEditor.exportModal.discardChangesCheckBoxDescription = Nếu chọn, trạng thái gốc của asset sẽ được khôi phục trên server bằng cách tải lại từ thư mục assets. Hữu ích khi hoàn tất công việc và sẵn sàng đẩy lên kho lưu trữ. Nếu server và client dùng chung thư mục asset (ví dụ: Chơi Đơn), tùy chọn này chỉ xóa mục khỏi danh sách trên.
+assetEditor.exportModal.discardButtonTooltip = Hủy Thay Đổi
+assetEditor.exportModal.columns.file = Tệp
+assetEditor.exportModal.columns.lastChangeDate = Thay Đổi Cuối
+assetEditor.exportModal.columns.lastChangeUsername = Bởi
+assetEditor.exportModal.tooltips.deleted = Asset đã bị xóa
+assetEditor.exportModal.tooltips.new = Asset đã được tạo
+assetEditor.exportModal.tooltips.renamed = Asset đã được đổi tên từ {oldPath}
+assetEditor.exportModal.tooltips.changed = Asset đã thay đổi
+
+assetEditor.filterModal.title = Lọc theo loại asset
+assetEditor.filterModal.searchPlaceholder = Tìm Loại Asset
+
+assetEditor.iconMassExportModal.title = Xuất Hàng Loạt Biểu Tượng Vật Phẩm
+assetEditor.iconMassExportModal.startButton = Bắt Đầu Xuất
+assetEditor.iconMassExportModal.statusLabel = Trạng Thái:
+assetEditor.iconMassExportModal.iconSize = Kích Thước Icon
+assetEditor.iconMassExportModal.starting = Đang bắt đầu...
+assetEditor.iconMassExportModal.status = {completeCount}/{totalCount} – {percentage}% - {failedCount} Lỗi - {skippedCount} Bỏ qua
+
+assetEditor.errors.invalidAssetsDirectory = Thư mục assets hợp lệ phải chứa thư mục Server và Common
+assetEditor.errors.failedToFetchAsset = Không thể tải asset "{path}"
+assetEditor.errors.failedToFetchParent = Có lỗi khi tải asset cha
+assetEditor.errors.recursiveParent = Không thể tải asset do tham chiếu vòng tròn giữa asset cha
+assetEditor.errors.errorOccurredFetching = Có lỗi khi tải asset này
+assetEditor.errors.assetNotFound = Asset này không tồn tại
+assetEditor.errors.unknownAssetType = Loại asset không xác định "{assetType}"
+assetEditor.errors.fileFormatNotSupported = Định dạng tệp này không được hỗ trợ
+assetEditor.errors.invalidJson = JSON Không Hợp Lệ
+assetEditor.errors.invalidAssetType = Loại asset không hợp lệ
+assetEditor.errors.missingId = Vui lòng nhập ID
+assetEditor.errors.failedExportErrors = Không thể xuất asset vì có lỗi xác thực
+assetEditor.errors.failedToSetupAssetTypes = Thiết lập loại asset thất bại
+assetEditor.errors.failedToLoadAssetFiles = Tải tệp asset thất bại
+assetEditor.errors.failedToLoadCommonAssetFiles = Tải tệp asset chung thất bại
+assetEditor.errors.failedToRenameAsset = Đổi tên asset thất bại
+assetEditor.errors.failedToDeleteAsset = Xóa asset thất bại
+assetEditor.errors.failedToCreateAsset = Tạo asset thất bại
+assetEditor.errors.assetTypeNotSetupForEditor = Loại asset này chưa được thiết lập để sửa trong editor
+assetEditor.errors.createDirectoryInvalidPath = Tạo thư mục thất bại vì không nằm trong thư mục assets
+assetEditor.errors.createDirectoryExists = Tạo thư mục thất bại vì nó đã tồn tại
+assetEditor.errors.createDirectoryOther = Tạo thư mục thất bại
+assetEditor.errors.renameDirectoryInvalidPath = Đổi tên thư mục thất bại vì không nằm trong thư mục assets
+assetEditor.errors.renameDirectoryExists = Đổi tên thư mục thất bại vì tên mới đã tồn tại
+assetEditor.errors.renameDirectoryMissing = Đổi tên thư mục thất bại vì thư mục gốc không tồn tại
+assetEditor.errors.renameDirectoryOther = Đổi tên thư mục thất bại
+assetEditor.errors.deleteDirectoryInvalidPath = Xóa thư mục thất bại vì không nằm trong thư mục assets
+assetEditor.errors.deleteDirectoryMissing = Xóa thư mục thất bại vì thư mục không tồn tại
+assetEditor.errors.deleteDirectoryOther = Xóa thư mục thất bại
+assetEditor.errors.directoryInvalidCharacters = Tên thư mục không được chứa ký tự như \ hoặc /
+assetEditor.errors.exportInProgress = Quá trình xuất đang diễn ra
+assetEditor.errors.cannotRevealUnexportedAsset = Không thể hiện tệp trong explorer/finder vì tệp chưa được xuất.
+assetEditor.errors.cannotPasteWrongType = Không thể dán giá trị: sai kiểu dữ liệu
+
+assetEditor.messages.assetExport.success = Đã lưu {count} asset
+assetEditor.messages.assetExport.none = Không asset nào được lưu
+assetEditor.messages.assetExport.errors = Lưu asset thất bại vì một số có lỗi
+assetEditor.messages.assetExport.failedSaving = Lưu asset thất bại
+assetEditor.messages.undoStackEmpty = Không có gì để hoàn tác
+assetEditor.messages.redoStackEmpty = Không có gì để làm lại
+assetEditor.messages.directoryDeleted = Đã xóa thư mục thành công
+assetEditor.messages.directoryCreated = Đã tạo thư mục thành công
+
+assetEditor.unexportedAssetsModal.quitTitle = Thoát Client?
+assetEditor.unexportedAssetsModal.continueTitle = Tiếp Tục?
+assetEditor.unexportedAssetsModal.text = Có thay đổi chưa xuất trong asset editor.
+assetEditor.unexportedAssetsModal.quitButton = Vẫn Thoát
+assetEditor.unexportedAssetsModal.continueButton = Vẫn Tiếp Tục
+
+assetEditor.diagnosticsTooltip.errors = Lỗi:
+assetEditor.diagnosticsTooltip.warnings = Cảnh báo:
+assetEditor.diagnosticsTooltip.hasChildErrors = Một số thuộc tính con có lỗi.
+assetEditor.diagnosticsTooltip.hasChildWarnings = Một số thuộc tính con có cảnh báo.
+
+assetEditor.configEditor.errors.failedToLoad = Tải editor thất bại. Kiểm tra log để biết chi tiết
+assetEditor.configEditor.showAllProperties = Hiện Tất Cả Thuộc Tính
+
+assetEditor.tabs.popup.close = Đóng
+assetEditor.tabs.popup.closeAll = Đóng Tất Cả
+assetEditor.tabs.popup.copyId = Sao Chép ID
+
+assetEditor.weatherDaytimeBar.togglePauseTime = Dừng/Tiếp Tục Thời Gian
+assetEditor.weatherDaytimeBar.previousDay = Ngày Trước
+assetEditor.weatherDaytimeBar.nextDay = Ngày Sau
+assetEditor.weatherDaytimeBar.lockTimeAndWeather = Khóa thời gian vào thời tiết hiện tại khi rời editor
+assetEditor.weatherDaytimeBar.currentDay = Ngày {day, number}
+
+assetEditor.initializeButton.inactive = Khởi tạo đối tượng
+assetEditor.initializeButton.active = Xóa đối tượng
+
+assetEditor.fileSaveStatus.Saved = Đã Lưu
+assetEditor.fileSaveStatus.Saving = Đang Lưu...
+assetEditor.fileSaveStatus.Unsaved = Chưa Lưu
+
+assetEditor.options.title = Tùy Chọn
+assetEditor.options.disconnect = Ngắt kết nối khỏi server
+assetEditor.options.exportItemIcons = Xuất Biểu Tượng Vật Phẩm
+assetEditor.options.settings = Cài Đặt
+
+assetEditor.tabs.tooltip = Asset {type}\n\
+\n\
+Gói: {pack}
+
+assetEditor.packModal.title.edit = Sửa Gói
+assetEditor.packModal.title.add = Thêm Gói
+assetEditor.packModal.readOnlyMessage = Gói này là chỉ đọc và không thể chỉnh sửa.
+assetEditor.packModal.editModeNote = Đổi Tên hoặc Nhóm của gói asset chỉ có hiệu lực sau khi khởi động lại server.
+assetEditor.packModal.identifierChangeWarning = CẢNH BÁO: Đổi định danh gói (Tên hoặc Nhóm) có thể gây lỗi ngay lập tức. Các asset tham chiếu tới gói này có thể bị hỏng cho đến khi khởi động lại server.
+assetEditor.packModal.field.name = Tên
+assetEditor.packModal.field.name.placeholder = Tên gói (định danh duy nhất)
+assetEditor.packModal.field.group = Nhóm
+assetEditor.packModal.field.group.placeholder = Nhóm gói (vd: Tên Bạn)
+assetEditor.packModal.field.version = Phiên bản
+assetEditor.packModal.field.version.placeholder = 1.0.0 (semver)
+assetEditor.packModal.field.website = Website
+assetEditor.packModal.field.website.placeholder = URL Website (tùy chọn)
+assetEditor.packModal.field.description = Mô Tả
+assetEditor.packModal.field.description.placeholder = Mô tả gói (tùy chọn)
+assetEditor.packModal.field.authors = Tác Giả
+assetEditor.packModal.authors.add = + Thêm
+assetEditor.packModal.authors.empty = Chưa có tác giả
+assetEditor.packModal.authors.entry = Tác Giả
+assetEditor.packModal.authors.name.placeholder = Tên
+assetEditor.packModal.authors.email.placeholder = Email (tùy chọn)
+assetEditor.packModal.authors.url.placeholder = URL (tùy chọn)
+assetEditor.packModal.button.save = Lưu
+assetEditor.packModal.errors.nameRequired = Yêu cầu tên gói
+assetEditor.packModal.errors.groupRequired = Yêu cầu nhóm gói
+assetEditor.packModal.errors.versionRequired = Yêu cầu phiên bản
+assetEditor.packModal.errors.versionInvalid = Định dạng phiên bản không hợp lệ (vd: 1.0.0)
+
+assetEditor.readOnlyAssetBar.message = Asset này là chỉ đọc vì gói asset chứa nó là chỉ đọc.
+assetEditor.readOnlyAssetBar.overrideButton = Ghi Đè Asset
+assetEditor.readOnlyAssetBar.tooltip = Asset này không thể sửa vì nằm trong gói chỉ đọc.\n\
+\n\
+Gói asset dạng nén (zip) không thể sửa, chỉ gói dạng thư mục mới sửa được.\n\
+\n\
+Bạn có thể ghi đè asset thông qua một gói asset tùy chỉnh.
+
+assetEditor.inheritanceWarning.message = Cảnh báo: Asset này có Cha nhưng trình sửa thuộc tính chưa hỗ trợ thừa kế đầy đủ.
+assetEditor.inheritanceWarning.tooltip = Asset này thừa kế thuộc tính từ asset khác (chỉ định trong "Parent").\n\n\
+Trình sửa hiện tại chưa hỗ trợ hiển thị đầy đủ thừa kế và chỉ hiện thuộc tính định nghĩa tại đây. \n\n\
+Các thuộc tính dùng giá trị từ asset cha được đánh dấu *.
+
+assetEditor.managePacksMenu.editPack = Sửa Gói
+assetEditor.managePacksMenu.addPack = Thêm Gói
+assetEditor.managePacksMenu.removePack = Xóa Gói
+
+assetEditor.confirmationModal.typeToConfirm = Nhập "{value}" để xác nhận:
+
+assetEditor.deletePackModal.title = Xóa Gói Asset?
+assetEditor.deletePackModal.text = Bạn có chắc chắn muốn xóa gói "{packId}" không?\n\
+\n\
+CẢNH BÁO: Thao tác này rất NGUY HIỂM!\n\
+\n\
+• Mọi asset trong gói này sẽ bị xóa vĩnh viễn\n\
+• Xóa gói khi đang chạy có thể gây lỗi, crash, hoặc hỏng dữ liệu\n\
+• Các tham chiếu tới asset trong gói này sẽ bị hỏng\n\
+• Không thể hoàn tác hành động này\n\
+\n\
+Chỉ tiếp tục nếu bạn hiểu rõ hậu quả.
+assetEditor.deletePackModal.confirmButton = Xóa Gói
+
+assetEditor.newAssetButton.readOnlyPackTooltip = Bạn không thể tạo asset mới vì gói asset được chọn là chỉ đọc.
+# === auth ===
+auth.sessionExpired.title = Session Expired
+auth.sessionExpired.message = Your session could not be refreshed. You have been switched to offline mode.\n\nYou can continue playing, but you won't be able to join servers or start new worlds until you restart the game.
+# === bench ===
+bench.Furniture_Bench = Bàn Ghế Nội Thất
+bench.Builders = Bàn Chế Tác Xây Dựng
+bench.Armor_Bench = Bàn Chế Tác Giáp
+bench.Weapon_Bench = Đe Thợ Rèn
+bench.Workbench = Bàn Chế Tạo
+bench.Farmingbench = Bàn Nông Gia
+bench.Farmingbench_old = Bàn Nông Gia (Cũ)
+bench.Cookingbench = Bếp Đầu Bếp
+bench.Loombench = Khung Cửi
+bench.Armory = Lò Rèn
+bench.Fieldcraft = Chế Tạo Dã Chiến
+bench.Arcanebench = Bàn Phù Thủy
+bench.Alchemybench = Bàn Giả Kim
+bench.Template = Mẫu
+bench.ArmorBench = Bàn Chế Tác Giáp
+bench.Architectsbench = Bàn Kiến Trúc Sư
+bench.Fieldcraft_Old = Chế Tạo Dã Chiến (Cũ)
+
+# === benchCategories ===
+benchCategories.Furniture_Beds = Giường
+benchCategories.Furniture_Misc = Khác
+benchCategories.Furniture_Gothic = Gothic
+benchCategories.Furniture_Lighting = Đèn & Đuốc
+benchCategories.Furniture_Pottery = Gốm Sứ
+benchCategories.Furniture_Textiles = Dệt May
+benchCategories.Furniture_Storage = Kho Chứa
+benchCategories.Furniture_Statues = Tượng
+benchCategories.Furniture_Seasonal = Theo Mùa
+benchCategories.Stairs = Cầu Thang
+benchCategories.Ornate = Trang Trí
+benchCategories.Sign = Biển Báo
+benchCategories.Roof = Mái Nhà
+benchCategories.Decorative = Đồ Trang Trí
+benchCategories.Wardrobe = Tủ Quần Áo
+benchCategories.Wall = Tường
+benchCategories.Pillar = Cột Trụ
+benchCategories.Shelf = Kệ
+benchCategories.Bricks = Gạch
+benchCategories.Trapdoor = Cửa Sập
+benchCategories.Gate = Cổng
+benchCategories.Smooth = Đá Mịn
+benchCategories.Structural-Rock = Đá Xây Dựng
+benchCategories.Platform = Sàn Gỗ
+benchCategories.Window = Cửa Sổ
+benchCategories.Beam = Dầm
+benchCategories.SmoothHalfSlab = Phiến Mịn
+benchCategories.HalfSlab = Phiến (Slab)
+benchCategories.Table = Bàn
+benchCategories.Stool = Ghế Đẩu
+benchCategories.Chair = Ghế
+benchCategories.Door = Cửa
+benchCategories.Ladder = Thang
+benchCategories.Armor_Hands = Găng Tay
+benchCategories.Armor_Legs = Quần
+benchCategories.Armor_Head = Mũ
+benchCategories.Armor_Chest = Áo Giáp
+benchCategories.Weapon_Shield = Khiên
+benchCategories.Weapon_Daggers = Dao Găm
+benchCategories.Weapon_Sword = Kiếm
+benchCategories.Weapon_Bow = Cung
+benchCategories.Weapon_Club = Gậy
+benchCategories.Weapon_Axe = Rìu
+benchCategories.Weapon_Mace = Chùy
+benchCategories.Weapon_Battleaxe = Rìu Chiến
+benchCategories.Weapon_Longsword = Trường Kiếm
+benchCategories.Workbench_Tools = Công Cụ
+benchCategories.Workbench_Weapons = Vũ Khí
+benchCategories.Workbench_Tinkering = Phụ Kiện
+benchCategories.Workbench_Crafting = Chế Tạo
+benchCategories.Workbench_Farming = Nông Nghiệp
+benchCategories.Seeds = Hạt Giống
+benchCategories.Other = Khác
+benchCategories.Saplings = Cây Non
+benchCategories.All = Tất Cả
+benchCategories.Prepared = Đã Chuẩn Bị
+benchCategories.Baked = Đã Nung
+benchCategories.Weapons = Vũ Khí
+benchCategories.Tools = Công Cụ
+benchCategories.Arcane_Misc = Khác
+benchCategories.Arcane_Portals = Cổng Dịch Chuyển
+benchCategories.Alchemy_Potions = Thuốc Phép
+benchCategories.Alchemy_Bombs = Bom
+benchCategories.Template = Mẫu
+# === builderTools ===
+builderTools.name = Công Cụ Xây Dựng
+builderTools.selectTool = Chọn Công Cụ
+builderTools.useTool = Sử Dụng Công Cụ
+builderTools.canNotUse = Không thể dùng công cụ xây dựng ngoài chế độ Sáng Tạo!
+
+builderTools.selectATool = Chuột trái vào công cụ xây dựng trong túi đồ hoặc thanh hotbar để cấu hình nó.
+builderTools.noToolSettings = Công cụ này không cần cấu hình.
+
+builderTools.favorites.nameTitle = Tên Công Cụ Yêu Thích
+builderTools.favorites.nameDescription = Vui lòng nhập tên cho công cụ yêu thích này
+
+builderTools.settings.ToolReachDistance.name = Tầm Xa Công Cụ
+builderTools.settings.ToolReachDistance.description = Chỉ định khoảng cách tối đa (hoặc bị khóa) để sử dụng công cụ
+builderTools.settings.ToolDelayMin.name = Độ Trễ Tối Thiểu
+builderTools.settings.ToolDelayMin.description = Chỉ định độ trễ tối thiểu (ms) giữa mỗi lần dùng công cụ
+builderTools.settings.EnableBrushShapeRendering.name = Hiển Thị Hình Dáng Cọ
+builderTools.settings.EnableBrushShapeRendering.description = Bật tắt hiển thị cọ giữa dạng khối và dạng khung dây
+builderTools.settings.BrushOpacity.name = Độ Mờ Cọ
+builderTools.settings.BrushOpacity.description = Điều chỉnh độ mờ của công cụ cọ được hiển thị
+builderTools.settings.SelectionOpacity.name = Độ Mờ Vùng Chọn
+builderTools.settings.SelectionOpacity.description = Điều chỉnh độ mờ của công cụ chọn được hiển thị
+builderTools.settings.SelectionPanelOpacity.name = Độ Mờ Bảng Chọn
+builderTools.settings.SelectionPanelOpacity.description = Điều chỉnh độ mờ của các bảng chọn có thể kéo thả
+builderTools.settings.FlightInertia.name = Quán Tính Bay
+builderTools.settings.FlightInertia.description = Thêm đà và giảm tốc từ từ khi bay (0 = dừng ngay, 100 = trôi tối đa)
+builderTools.settings.FlightMode.name = Chế Độ Bay
+builderTools.settings.FlightMode.description = Chọn giữa bay lơ lửng tại chỗ hoặc bay theo hướng camera
+builderTools.settings.DisplayLegend.name = Hiển Thị Chú Thích
+builderTools.settings.DisplayLegend.description = Hiện hoặc ẩn bảng chú thích công cụ xây dựng
+builderTools.settings.NoClip.name = Xuyên Tường (No Clip)
+builderTools.settings.NoClip.description = Tắt va chạm khi bay, cho phép bạn đi xuyên qua khối
+builderTools.settings.AirPlacement.name = Đặt Trên Không
+builderTools.settings.AirPlacement.description = Cho phép đặt khối giữa không trung mà không cần điểm tựa
+builderTools.settings.AllowNPCDetection.name = Cho Phép NPC Phát Hiện
+builderTools.settings.AllowNPCDetection.description = Khi bật, NPC có thể phát hiện và phản ứng với bạn trong chế độ Sáng Tạo
+builderTools.settings.RespondToHit.name = Phản Hồi Khi Bị Đánh
+builderTools.settings.RespondToHit.description = Khi bật, bạn có thể bị đẩy lùi và nhận hiệu ứng khi bị đánh dù đang bất tử
+builderTools.settings.BrushShapeRendering.name = Hiển Thị Dáng Cọ
+builderTools.settings.BrushShapeRendering.description = Chuyển đổi xem trước cọ giữa dạng khung dây và dạng khối
+builderTools.settings.FlightSpeedMultiplier.description = Điều chỉnh tốc độ bay và di chuyển
+builderTools.settings.BrushSoundsEnabled.description = Bật hoặc tắt hiệu ứng âm thanh khi dùng công cụ cọ
+builderTools.settings.BrushSoundVolume.description = Điều chỉnh âm lượng hiệu ứng âm thanh của cọ
+builderTools.settings.HideHud.description = Ẩn tất cả thành phần HUD
+builderTools.settings.HideHotbar.description = Ẩn thanh công cụ khi ở chế độ Sáng Tạo
+builderTools.settings.HideCompass.description = Ẩn la bàn khi ở chế độ Sáng Tạo
+builderTools.settings.HideNotifications.description = Ẩn thông báo khi ở chế độ Sáng Tạo
+builderTools.settings.HideChat.description = Ẩn khung chat khi ở chế độ Sáng Tạo
+builderTools.settings.HideHeldItem.description = Ẩn vật phẩm trên tay khi ở chế độ Sáng Tạo
+builderTools.settings.ShowEntityMarkers.description = Hiện đánh dấu thực thể khi ở chế độ Sáng Tạo
+builderTools.settings.Fullbright.description = Bật chế độ siêu sáng, làm mọi khối sáng hoàn toàn bất kể ánh sáng môi trường
+
+builderTools.panel.settings = Cài Đặt
+builderTools.panel.brushes = Cọ Vẽ
+builderTools.panel.brushSettings = Cài Đặt Cọ
+builderTools.panel.generalSettings = Cài Đặt Chung
+builderTools.panel.maskSettings = Cài Đặt Mặt Nạ
+builderTools.panel.quickSettings = Cài Đặt Nhanh
+builderTools.quickSettings.title = Cài Đặt Nhanh Chế Độ Sáng Tạo
+builderTools.panel.clearSelection = Xóa Vùng Chọn
+builderTools.panel.enableEmptyFilter = Bật bộ lọc 'Trống'
+builderTools.panel.invertEntireMask = Đảo ngược toàn bộ mặt nạ
+builderTools.panel.useCustomMaskCommandEntry = Dùng lệnh mặt nạ tùy chỉnh
+
+builderTools.replace.materialsToReplace = [TMP] Vật liệu cần thay thế:
+builderTools.replace.replaceWith = [TMP] Thay thế bằng:
+
+builderTools.legend.title = Chú Thích
+builderTools.legend.pickMaterial = Chọn vật liệu
+builderTools.legend.setMask = Đặt làm mặt nạ
+builderTools.legend.addMask = Thêm vào mặt nạ
+builderTools.legend.changeHeight = Đổi chiều cao hình dạng
+builderTools.legend.changeWidth = Đổi chiều rộng hình dạng
+builderTools.legend.favoriteMaterials = Vật liệu yêu thích
+builderTools.legend.selectedMaterial = Vật liệu đã chọn
+builderTools.legend.shiftFasterChange = Giữ Shift để thay đổi nhanh hơn
+builderTools.legend.undo = Hoàn Tác
+builderTools.legend.redo = Làm Lại
+builderTools.legend.addRemoveFavorite = Thêm/Xóa vật liệu yêu thích
+builderTools.legend.alt = Alt +
+builderTools.legend.shiftalt = Shift + Alt +
+builderTools.legend.shift = Shift +
+
+builderTools.legend.PaintBrush.Page1.Title = Cọ Cơ Bản
+builderTools.legend.PaintBrush.Page1.Description = Công Cụ Cọ Vẽ cho phép bạn đặt và xóa khối với nhiều hình dạng, kích thước và vật liệu khác nhau
+builderTools.legend.PaintBrush.Page1.DestroyBlocks = Phá hủy khối nơi bạn nhắm tới
+builderTools.legend.PaintBrush.Page1.PlaceBlocks = Đặt khối nơi bạn nhắm tới, theo vật liệu đã thiết lập
+builderTools.legend.PaintBrush.Page1.SelectTargetMaterial = Chọn vật liệu mục tiêu
+builderTools.legend.PaintBrush.Page1.AddTargetMaterial = Thêm vật liệu mục tiêu như đa-vật-liệu
+builderTools.legend.PaintBrush.Page1.UndoLastBrush = Hoàn tác hành động cọ gần nhất
+builderTools.legend.PaintBrush.Page1.RedoLastUndo = Làm lại hành động vừa hoàn tác
+builderTools.legend.PaintBrush.Page1.EditInventoryProperties = Sửa vật liệu, kích thước, hình dạng và thuộc tính khác từ túi đồ
+builderTools.legend.PaintBrush.Page1.AirPlacementTitle = Đặt Trên Không
+builderTools.legend.PaintBrush.Page1.AirPlacementHotkey = Bật/Tắt chế độ nhắm đặt trên không
+builderTools.legend.PaintBrush.Page1.AirPlacementDistanceChange = Đổi khoảng cách đặt trên không
+builderTools.legend.PaintBrush.Page2.Title = Khóa Trục & Mặt Nạ
+builderTools.legend.PaintBrush.Page2.AxisLock = Khóa Trục
+builderTools.legend.PaintBrush.Page2.AxisLockDescription = Cho phép dính cọ vào một bề mặt phẳng, có thể di chuyển và xoay. Các phím tắt sau cho phép bạn hiện, sửa, và thoát chế độ bề mặt.
+builderTools.legend.PaintBrush.Page2.ShowSurfaceMoveTool = Hiện Công Cụ Di Chuyển Bề Mặt
+builderTools.legend.PaintBrush.Page2.ShowSurfaceRotationTool = Hiện Công Cụ Xoay Bề Mặt
+builderTools.legend.PaintBrush.Page2.UseBrush = Dùng Cọ
+builderTools.legend.PaintBrush.Page2.ExitAxisLockMode = Thoát chế độ Khóa Trục
+builderTools.legend.PaintBrush.Page2.BlockMasking = Mặt Nạ Khối
+builderTools.legend.PaintBrush.Page2.BlockMaskingDescription = Cho phép thiết lập vật liệu cho cọ để giới hạn thay đổi chỉ trên các khối khớp với vật liệu đó
+builderTools.legend.PaintBrush.Page2.BrushMenuMaskingTab = Tab Mặt Nạ Menu Cọ
+builderTools.legend.PaintBrush.Page2.MaskConfigDescription = Nhấn biểu tượng bút chì ở góc phải trên để chuyển sang bảng 'Cấu Hình Mặt Nạ'. Tại đó bạn có thể tạo mặt nạ phức tạp hơn dùng vật phẩm từ túi đồ. Di chuột qua các thuật ngữ trong UI để biết thêm thông tin.
+builderTools.legend.PaintBrush.Page3.Title = Cọ Kịch Bản / Đặt Trên Không
+builderTools.legend.PaintBrush.Page3.Description = Cọ Kịch Bản (Scriptable Brushes)\n\
+Bạn có thể tạo logic đặt khối tùy chỉnh dùng lệnh và asset như "Cọ Sông", "Cọ Núi", và bất kỳ cọ nào bạn tưởng tượng ra!
+builderTools.legend.PaintBrush.Page3.CreateBrushesDescription = Để tạo cọ riêng, hãy xem các mẫu trong thư mục Assets/MacroCommands/Brushes/ trong assets. Bạn có thể dùng lệnh /help trong game để tìm hiểu thêm về mọi thao tác cấu hình cọ. Bạn cũng cần tạo một vật phẩm Cọ Vẽ; xem thư mục Assets/Server/Item/Items/EditorTool/ScriptedBrushes/ để biết ví dụ.
+builderTools.legend.PaintBrush.Page3.TestingBrushesTitle = Thử Nghiệm Cọ Phát Triển
+builderTools.legend.PaintBrush.Page3.TestingBrushesDescription = Dùng '/sb load' để mở UI và duyệt tất cả cọ kịch bản khả dụng, hoặc '/sb load <tên>' để tải trực tiếp một cọ cụ thể. Điều này cho phép bạn thử cọ mà không cần tạo vật phẩm trước. Dùng '/sb clear' để tắt khi xong.
+
+builderTools.legend.LineBrush.Page1.Title = Cọ Đường Thẳng
+builderTools.legend.LineBrush.Page1.Description = Cho phép xây các đường thẳng bằng khối
+builderTools.legend.LineBrush.Page1.StartOrAddPoint = Bắt đầu hoặc thêm điểm vào đường thẳng
+builderTools.legend.LineBrush.Page1.CancelLine = Hủy Đường Thẳng
+builderTools.legend.LineBrush.Page1.SnapToAngles = Giữ để bật bắt điểm theo các góc 45 độ
+builderTools.legend.LineBrush.Page1.EditInventoryProperties = Sửa vật liệu, kích thước và thuộc tính khác từ túi đồ
+
+builderTools.legend.MachinimaTool.Page1.Title = Bắt Đầu
+builderTools.legend.MachinimaTool.Page1.Description = Tạo hoạt ảnh keyframe dùng diễn viên, camera, hạt, âm thanh, và hơn thế nữa! Hoàn hảo cho phim cắt cảnh và đoạn phim ngắn.
+builderTools.legend.MachinimaTool.Page1.OpensMenu = Mở Giao Diện Machinima Editor
+builderTools.legend.MachinimaTool.Page1.BaseCommand = Lệnh cơ sở cho mọi thao tác machinima
+builderTools.legend.MachinimaTool.Page1.Scenes = Cảnh (Scenes)\n\
+Một Cảnh là nơi chứa machinima của bạn. Nó lưu trữ tất cả diễn viên, keyframe, và cài đặt.
+builderTools.legend.MachinimaTool.Page1.CreatingFirstScene = Tạo Cảnh đầu tiên của bạn\n\
+1. Tìm một vị trí đẹp cho machinima của bạn\n\
+2. Mở Menu Machinima\n\
+3. Nhấn vào biểu tượng + để tạo Cảnh mới\n\
+4. Thêm Diễn Viên đầu tiên của bạn!
+builderTools.legend.MachinimaTool.Page1.Actors = Diễn Viên (Actors)\n\
+Một Diễn Viên là đối tượng có thể tạo keyframe. Xem trang tiếp theo cho các loại diễn viên.
+builderTools.legend.MachinimaTool.Page1.AddingCameraActor = Thêm một Diễn Viên Camera\n\
+1. Đặt vị trí bản thân nơi bạn muốn đặt camera\n\
+2. Mở Menu Machinima\n\
+3. Nhấn biểu tượng + dưới danh sách cảnh\n\
+4. Chọn "Camera" từ menu thả xuống\n\
+5. Giờ bạn có thể nhấn vào camera để đặt lại vị trí, và nhấn C để chuyển đổi góc nhìn camera!
+
+builderTools.legend.MachinimaTool.Page2.Title = Loại Diễn Viên
+builderTools.legend.MachinimaTool.Page2.Description = Các loại diễn viên khác nhau phục vụ mục đích khác nhau. Chúng đều là đối tượng có thể tạo hoạt ảnh cho phép kiểm soát vị trí, xoay, và các giá trị khác. Diễn viên được thêm qua Menu Machinima
+builderTools.legend.MachinimaTool.Page2.CameraHeader = Camera
+builderTools.legend.MachinimaTool.Page2.CameraDesc = Cho phép di chuyển camera theo đường dẫn và tạo hoạt ảnh cho nhiều cài đặt như FOV và Tốc độ.
+builderTools.legend.MachinimaTool.Page2.EntityHeader = Thực Thể
+builderTools.legend.MachinimaTool.Page2.EntityDesc = Nhân vật hoạt hình với mô hình. Hỗ trợ xoay đầu/thân và sự kiện hoạt ảnh.
+builderTools.legend.MachinimaTool.Page2.PlayerHeader = Người Chơi
+builderTools.legend.MachinimaTool.Page2.PlayerDesc = Tương tự Thực Thể, tham chiếu tới người chơi cục bộ.
+builderTools.legend.MachinimaTool.Page2.ReferenceHeader = Tham Chiếu
+builderTools.legend.MachinimaTool.Page2.ReferenceDesc = Điểm đánh dấu vô hình. Hữu ích cho việc nhắm mục tiêu và vị trí tham chiếu. Cho phép đặt mục tiêu camera để theo dõi điểm đó.
+builderTools.legend.MachinimaTool.Page2.ItemHeader = Vật Phẩm
+builderTools.legend.MachinimaTool.Page2.ItemDesc = Hiển thị vật phẩm trong thế giới. Có thể định vị và tạo hoạt ảnh.
+builderTools.legend.MachinimaTool.Page2.AddActorCommand = Lệnh: .mach actor add [loại] [tên]\n\
+Các loại: camera, entity, player, ref, item
+
+builderTools.legend.MachinimaTool.Page3.Title = Điều Khiển Phát Lại
+builderTools.legend.MachinimaTool.Page3.Description = Điều khiển phát lại cho phép xem trước cảnh bằng cách chạy hoạt ảnh tất cả diễn viên theo đường dẫn keyframe. Sử dụng để tua thời gian, nhảy giữa các keyframe, và kiểm tra hoạt ảnh. Mỗi khung hình sẽ cập nhật tất cả diễn viên, chạy các hoạt ảnh.
+builderTools.legend.MachinimaTool.Page3.TogglePause = Dừng / Tiếp Tục
+builderTools.legend.MachinimaTool.Page3.ContinuousPlayback = Bật/Tắt Phát Lại Liên Tục (Lặp)
+builderTools.legend.MachinimaTool.Page3.AutoRestart = Bật/Tắt Tự Động Khởi Động Lại khi hết cảnh
+builderTools.legend.MachinimaTool.Page3.RestartScene = Khởi Động Lại Cảnh từ đầu
+builderTools.legend.MachinimaTool.Page3.EndScene = Nhảy tới khung cuối
+builderTools.legend.MachinimaTool.Page3.NavigationTitle = Điều Hướng Khung Hình:
+builderTools.legend.MachinimaTool.Page3.FrameScrub = Tua qua các khung hình (giữ để liên tục)
+builderTools.legend.MachinimaTool.Page3.JumpKeyframe = Nhảy tới điểm keyframe trước / sau
+builderTools.legend.MachinimaTool.Page3.SpeedModifiers = Giữ SHIFT để x2 tốc độ, ALT để x0.5 tốc độ
+
+builderTools.legend.MachinimaTool.Page4.Title = Sửa Keyframe
+builderTools.legend.MachinimaTool.Page4.Description = Keyframe định nghĩa vị trí, góc xoay, và cài đặt của diễn viên tại thời điểm cụ thể. Hệ thống nội suy giữa các keyframe để tạo đường dẫn mượt mà. Thêm keyframe để tạo chuyển động, sửa chúng để tinh chỉnh thời gian và vị trí.
+builderTools.legend.MachinimaTool.Page4.AddKeyframe = Thêm keyframe mới vào cuối đường dẫn của diễn viên, mở rộng hoạt ảnh
+builderTools.legend.MachinimaTool.Page4.AddAtCurrentFrame = Chèn keyframe tại vị trí phát lại hiện tại
+builderTools.legend.MachinimaTool.Page4.CopyKeyframe = Sao chép cài đặt keyframe đã chọn để dán vào diễn viên hoặc khung khác
+builderTools.legend.MachinimaTool.Page4.DeleteKeyframe = Xóa keyframe bạn đang trỏ chuột vào
+builderTools.legend.MachinimaTool.Page4.EditKeyframe = Mở gizmo để điều chỉnh vị trí và góc xoay keyframe
+builderTools.legend.MachinimaTool.Page4.MoveActor = Đặt lại vị trí toàn bộ đường dẫn diễn viên
+builderTools.legend.MachinimaTool.Page4.EditFrameTime = Đổi thời điểm keyframe này xuất hiện trên dòng thời gian
+builderTools.legend.MachinimaTool.Page4.AdjustFrameTime = Dịch chuyển thời gian keyframe sớm hơn hoặc muộn hơn
+
+builderTools.legend.MachinimaTool.Page5.Title = Tương Tác Chuột
+builderTools.legend.MachinimaTool.Page5.Description = Nhấn vào các nút keyframe trong thế giới để tương tác:
+builderTools.legend.MachinimaTool.Page5.SelectKeyframe = Chọn keyframe (vào chế độ Di Chuyển Tự Do)
+builderTools.legend.MachinimaTool.Page5.JumpToKeyframe = Đặt làm hoạt động và nhảy tới khung hình đó
+builderTools.legend.MachinimaTool.Page5.GizmoTitle = Điều Khiển Gizmo:
+builderTools.legend.MachinimaTool.Page5.TranslationGizmo = Mở Gizmo Di Chuyển (khóa trục)
+builderTools.legend.MachinimaTool.Page5.RotationGizmo = Mở Gizmo Xoay (đầu/thân)
+builderTools.legend.MachinimaTool.Page5.FreeMoveTitle = Chế Độ Di Chuyển Tự Do:
+builderTools.legend.MachinimaTool.Page5.FreeMoveDescription = Chuột trái để xác nhận vị trí, Chuột phải để hủy.\n\
+Giữ SHIFT để bắt dính bề mặt ở xa.\n\
+Giữ ALT để bỏ qua bắt dính bề mặt.
+
+builderTools.legend.MachinimaTool.Page6.Title = Chế Độ Chọn
+builderTools.legend.MachinimaTool.Page6.Description = Chế độ chọn xác định cái gì sẽ di chuyển khi dùng công cụ biến đổi. Chọn chế độ phù hợp dựa trên thứ bạn muốn định vị lại.
+builderTools.legend.MachinimaTool.Page6.CycleMode = Đổi giữa các chế độ chọn
+builderTools.legend.MachinimaTool.Page6.KeyframeModeTitle = Chế Độ Keyframe (Mặc Định)
+builderTools.legend.MachinimaTool.Page6.KeyframeModeDesc = Chỉ di chuyển keyframe được chọn. Dùng để tinh chỉnh chính xác từng điểm trên đường dẫn diễn viên mà không ảnh hưởng keyframe khác.
+builderTools.legend.MachinimaTool.Page6.ActorModeTitle = Chế Độ Diễn Viên
+builderTools.legend.MachinimaTool.Page6.ActorModeDesc = Di chuyển tất cả keyframe của diễn viên được chọn cùng nhau. Toàn bộ đường dẫn dịch chuyển như một khối, giữ nguyên hình dạng hoạt ảnh.
+builderTools.legend.MachinimaTool.Page6.SceneModeTitle = Chế Độ Cảnh
+builderTools.legend.MachinimaTool.Page6.SceneModeDesc = Di chuyển gốc tọa độ của toàn bộ cảnh, dịch chuyển tất cả diễn viên và đường dẫn của họ cùng nhau. Hữu ích để dời toàn bộ machinima sang khu vực khác.
+
+builderTools.legend.MachinimaTool.Page7.Title = Hiển Thị & Gốc Tọa Độ
+builderTools.legend.MachinimaTool.Page7.DisplayTitle = Bật Tắt Hiển Thị:
+builderTools.legend.MachinimaTool.Page7.ToggleDisplay = Bật/Tắt lớp phủ editor
+builderTools.legend.MachinimaTool.Page7.TogglePathNodes = Bật/Tắt hiển thị nút đường dẫn
+builderTools.legend.MachinimaTool.Page7.ToggleCamera = Bật/Tắt diễn viên camera
+builderTools.legend.MachinimaTool.Page7.ToggleFrustum = Bật/Tắt hiển thị khung nhìn camera
+builderTools.legend.MachinimaTool.Page7.OriginTitle = Điều Khiển Gốc Cảnh:
+builderTools.legend.MachinimaTool.Page7.GoToOrigin = Dịch chuyển tới gốc cảnh
+builderTools.legend.MachinimaTool.Page7.SetOrigin = Đặt gốc cảnh tại vị trí người chơi
+builderTools.legend.MachinimaTool.Page7.OffsetToOrigin = Dời toàn bộ cảnh tới vị trí người chơi
+
+builderTools.legend.MachinimaTool.Page8.Title = Đường Dẫn & Đường Cong
+builderTools.legend.MachinimaTool.Page8.Description = Chọn cách nội suy keyframe:
+builderTools.legend.MachinimaTool.Page8.LinearHeader = Tuyến Tính (Mặc Định)
+builderTools.legend.MachinimaTool.Page8.LinearDesc = Đường thẳng giữa các keyframe. Chuyển động đơn giản và dễ đoán.
+builderTools.legend.MachinimaTool.Page8.BezierHeader = Bezier
+builderTools.legend.MachinimaTool.Page8.BezierDesc = Đường cong mượt mà với tay cầm điều khiển bạn có thể kéo để uốn nắn đường dẫn.
+builderTools.legend.MachinimaTool.Page8.SplineHeader = Spline
+builderTools.legend.MachinimaTool.Page8.SplineDesc = Đường cong tự động mượt mà đi qua tất cả keyframe.
+builderTools.legend.MachinimaTool.Page8.BezierCommands = Lệnh Đường Dẫn:
+builderTools.legend.MachinimaTool.Page8.EnableBezier = Bật bezier
+builderTools.legend.MachinimaTool.Page8.SmoothBezier = Làm mượt tay cầm
+builderTools.legend.MachinimaTool.Page8.EnableSpline = Bật spline
+
+builderTools.legend.MachinimaTool.Page9.Title = Lệnh Console
+builderTools.legend.MachinimaTool.Page9.SceneCommands = Cảnh: .mach scene [list | add | remove | save | load | copy | set | rename | rotate | clear]
+builderTools.legend.MachinimaTool.Page9.ActorCommands = Diễn Viên: .mach actor [list | add | remove | set | model | move | clone | rotate | scale | clear]
+builderTools.legend.MachinimaTool.Page9.EventCommands = Sự Kiện: .mach event [list | add | remove]\n\
+Các loại sự kiện: animation, camera, command, particle, target
+builderTools.legend.MachinimaTool.Page9.FileCommands = Tệp: .mach save | load | files | zip | autosave [seconds]
+builderTools.legend.MachinimaTool.Page9.UtilityCommands = Tiện Ích: .mach tool | fps [value] | speed [value] | align | demo [1-7] | restart
+
+builderTools.legend.PasteTool.Page1.Title = Cọ Dán Prefab
+builderTools.legend.PasteTool.Page1.Description = Cho phép bạn dán nhanh prefab như dùng cọ. Hỗ trợ hầu hết tính năng của Cọ Vẽ.
+builderTools.legend.PasteTool.Page1.LoadPrefabOrCopy = Tải prefab hoặc sao chép vùng chọn
+builderTools.legend.PasteTool.Page1.UseSelectionContents = Để dùng nội dung vùng chọn, hãy tạo vùng chọn bằng công cụ chọn và gõ '/copy', sau đó quay lại công cụ dán để dùng bản sao
+builderTools.legend.PasteTool.Page1.OpensPrefabList = Mở Danh Sách Prefab; nhấn vào prefab để tải
+builderTools.legend.PasteTool.Page1.PastePrefab = Dán prefab; giữ để quét prefab
+builderTools.legend.PasteTool.Page1.StickPrefab = Dính prefab vào mục tiêu hoặc gỡ nếu đang dính
+builderTools.legend.PasteTool.Page1.RotatePrefabY = Xoay quanh trục Y
+builderTools.legend.PasteTool.Page1.RotatePrefabX = Xoay quanh trục X
+builderTools.legend.PasteTool.Page1.RotatePrefabZ = Xoay quanh trục Z
+builderTools.legend.PasteTool.Page1.ShowTexture = Bật/Tắt hiển thị texture khối
+builderTools.legend.PasteTool.Page1.CycleOrigin = Đổi gốc tọa độ (Dưới/Giữa/Trên)
+builderTools.legend.PasteTool.Page2.Title = Phím Bổ Trợ
+builderTools.legend.PasteTool.Page2.ShiftPrefabLeftRight = Dịch prefab trái hoặc phải
+builderTools.legend.PasteTool.Page2.ShiftPrefabForwardBackward = Dịch prefab trước hoặc sau
+builderTools.legend.PasteTool.Page2.ShiftPrefabUp = Dịch prefab lên
+builderTools.legend.PasteTool.Page2.ShiftPrefabDown = Dịch prefab xuống
+builderTools.legend.PasteTool.Page2.RotatePrefabLeftRight = Xoay prefab trái hoặc phải
+builderTools.legend.PasteTool.Page2.RollPrefabLeftRight = Nghiêng prefab trái hoặc phải
+builderTools.legend.PasteTool.Page2.RollPrefabForwardBackward = Nghiêng prefab trước hoặc sau
+builderTools.legend.PasteTool.Page2.ResetShifting = Đặt lại dịch chuyển
+
+builderTools.legend.SculptBrush.Page1.Title = Cọ Điêu Khắc
+builderTools.legend.SculptBrush.Page1.Description = Cho phép nâng và hạ địa hình để điêu khắc và pha trộn hình dạng chính xác hơn. Hỗ trợ hầu hết tính năng của Cọ Vẽ.
+builderTools.legend.SculptBrush.Page1.MeltAwayBlocks = Làm tan chảy khối nơi bạn nhắm tới, từng lớp một
+builderTools.legend.SculptBrush.Page1.RaiseLayer = Nâng một lớp khối nơi bạn nhắm tới
+builderTools.legend.SculptBrush.Page1.Smooth = Làm mượt địa hình gồ ghề
+builderTools.legend.SculptBrush.Page1.MaterialSelectedDescription = Khi chọn một vật liệu, đặt một lớp vật liệu đó nơi bạn nhắm tới
+builderTools.legend.SculptBrush.Page1.SelectTargetMaterial = Chọn vật liệu mục tiêu
+builderTools.legend.SculptBrush.Page1.UndoLastBrush = Hoàn tác hành động cọ gần nhất
+builderTools.legend.SculptBrush.Page1.RedoLastUndo = Làm lại hành động vừa hoàn tác
+builderTools.legend.SculptBrush.Page1.EditInventoryProperties = Sửa vật liệu, kích thước, hình dạng và thuộc tính khác từ túi đồ
+
+builderTools.legend.SelectionTool.Page1.Title = Vùng Chọn Cơ Bản
+builderTools.legend.SelectionTool.Page1.CreatingSelection = Tạo Vùng Chọn:
+builderTools.legend.SelectionTool.Page1.HoldAndDrag = 1. Giữ và kéo để chọn trục đầu tiên, rồi thả ra
+builderTools.legend.SelectionTool.Page1.AdjustAndClick = 2. Điều chỉnh chuột, rồi nhấn lần nữa để đặt chiều thứ ba
+builderTools.legend.SelectionTool.Page1.ClearSelection = Xóa Vùng Chọn
+builderTools.legend.SelectionTool.Page1.ClickDragPanels = Nhấn & Kéo trên Bảng Chọn
+builderTools.legend.SelectionTool.Page1.ChangeSelectionSize = Đổi Kích Thước Vùng Chọn
+builderTools.legend.SelectionTool.Page1.MoveSelection = Di Chuyển Vùng Chọn
+builderTools.legend.SelectionTool.Page1.ExtrudeFace = Kéo Dãn Mặt (Extrude)
+builderTools.legend.SelectionTool.Page1.MultipleSelections = Đa Vùng Chọn:
+builderTools.legend.SelectionTool.Page1.NextSelection = Vùng Chọn Tiếp
+builderTools.legend.SelectionTool.Page1.PreviousSelection = Vùng Chọn Trước
+builderTools.legend.SelectionTool.Page1.SetRedPoint = Đặt điểm Đỏ tại mục tiêu
+builderTools.legend.SelectionTool.Page1.SetGreenPoint = Đặt điểm Xanh tại mục tiêu
+builderTools.legend.SelectionTool.Page2.Title = Sao Chép / Di Chuyển / Xoay
+builderTools.legend.SelectionTool.Page2.WithSelectionCreated = Với vùng chọn đã tạo:
+builderTools.legend.SelectionTool.Page2.ShowMoveTool = Hiện Công Cụ Di Chuyển
+builderTools.legend.SelectionTool.Page2.AttachToCursor = Gắn Vùng Chọn vào Con Trỏ
+builderTools.legend.SelectionTool.Page2.ShowRotationTool = Hiện Công Cụ Xoay
+builderTools.legend.SelectionTool.Page2.PasteAndExit = Dán và Thoát
+builderTools.legend.SelectionTool.Page2.DuplicatePasteContinue = Nhân Bản, Dán, và Tiếp Tục
+builderTools.legend.SelectionTool.Page2.CancelMovement = Hủy di chuyển và xoay
+builderTools.legend.SelectionTool.Page2.DuplicateSelection = Nhân bản vùng chọn, rồi vào chế độ Di Chuyển / Xoay
+builderTools.legend.SelectionTool.Page2.UsingYourSelection = Sử dụng Vùng Chọn của bạn:
+builderTools.legend.SelectionTool.Page2.CopySelection = Sao Chép Vùng Chọn
+builderTools.legend.SelectionTool.Page2.CopyUsageOptions = Sau đó dùng Công Cụ Dán (cọ + xem trước) hoặc lệnh '/paste'
+builderTools.legend.SelectionTool.Page2.SavingPrefabs = Lưu Prefab:
+builderTools.legend.SelectionTool.Page2.SavePrefabCommand = Lưu vùng chọn thành prefab bằng lệnh chat
+builderTools.legend.SelectionTool.Page2.LoadPrefabReference = Xem chú thích Công Cụ Dán để biết cách tải prefab qua UI
+builderTools.legend.SelectionTool.Page3.Title = Lệnh Vùng Chọn
+builderTools.legend.SelectionTool.Page3.BasicCommands = Lệnh Cơ Bản:\n\
+- /set [Đặt khối cho vùng chọn]\n\
+- /clear [Xóa tất cả khối trong vùng chọn]\n\
+- /walls [Thêm tường cho vùng chọn]\n\
+- /move [Di chuyển nội dung vùng chọn theo hướng bạn nhìn]\n\
+- /undo và /redo [Hoàn tác và Làm lại X lần]\n\
+- /copy [Sao chép vùng chọn vào bộ nhớ tạm]\n\
+- /cut [Cắt vùng chọn vào bộ nhớ tạm]\n\
+- /paste [Dán bộ nhớ tạm tại vị trí của bạn]\n\
+- /stack [Xếp chồng vùng chọn theo hướng bạn nhìn X lần]\n\
+- /replace [Thay thế vật liệu này bằng vật liệu khác]\n\
+- /hollow [Làm rỗng hình dạng, để lại tâm trống]\n\
+- /flip [Lật khối theo hướng bạn nhìn]\n\
+- /rotate [Xoay vùng chọn]\n\
+- /expand [Mở rộng vùng chọn theo hướng bạn nhìn]\n\
+- /contract [Thu nhỏ vùng chọn một khoảng]\n\
+- /deselect [Xóa hộp chọn]
+builderTools.legend.SelectionTool.Page3.SeeHelpMenu = Xem menu '/help' để biết thêm lệnh có thể chạy trên vùng chọn!
+
+builderTools.legend.RulerTool.Page1.Title = Đo Đạc Cơ Bản
+builderTools.legend.RulerTool.Page1.Description = Công Cụ Thước Kẻ cho phép đo khoảng cách giữa nhiều điểm trong không gian 3D, hỗ trợ nhiều đường đo.
+builderTools.legend.RulerTool.Page1.PlacePoint = Đặt điểm đo tại vị trí mục tiêu
+builderTools.legend.RulerTool.Page1.EndCurrentLine = Kết thúc đường đo hiện tại và bắt đầu đường mới
+builderTools.legend.RulerTool.Page1.SnapToAngles = Giữ để bật bắt điểm theo góc 45 độ để đo chính xác
+builderTools.legend.RulerTool.Page1.DistanceMeasurement = Khoảng cách được hiển thị tại mỗi điểm và dọc theo từng đoạn thẳng. Đường kẻ được mã màu: Đỏ (trục X), Xanh lá (trục Y), Xanh dương (trục Z), Trắng (chéo)
+
+builderTools.legend.RulerTool.Page2.Title = Sửa Điểm & Đường
+builderTools.legend.RulerTool.Page2.PointEditing = Sửa điểm hiện có:
+builderTools.legend.RulerTool.Page2.MovePoint = Chuột phải vào điểm để nhấc lên và di chuyển
+builderTools.legend.RulerTool.Page2.DropPoint = Chuột phải lần nữa để thả điểm tại vị trí mới
+builderTools.legend.RulerTool.Page2.DeletePoint = Xóa điểm đang trỏ tới
+builderTools.legend.RulerTool.Page2.ClearCurrentLine = Xóa tất cả điểm của đường đo hiện tại
+builderTools.legend.RulerTool.Page2.ClearAllLines = Xóa tất cả đường đo và đặt lại công cụ
+
+builderTools.legend.RulerTool.Page3.Title = Nhiều Đường Đo
+builderTools.legend.RulerTool.Page3.Description = Công Cụ Thước Kẻ hỗ trợ tạo và quản lý nhiều đường đo riêng biệt. Mỗi đường được theo dõi và chỉnh sửa độc lập.
+builderTools.legend.RulerTool.Page3.NextLine = Chuyển sang đường đo tiếp theo
+builderTools.legend.RulerTool.Page3.PreviousLine = Chuyển về đường đo trước đó
+builderTools.legend.RulerTool.Page3.SwitchToLine = Chuột trái vào một điểm thuộc đường khác để chuyển sang đường đó
+builderTools.legend.RulerTool.Page3.WorkflowTip = Mẹo: Sau khi đặt các điểm trên một đường, chuột trái để hoàn thành và tự động bắt đầu đường mới. Các đường không hoạt động sẽ hiển thị mờ đi.
+
+builderTools.legend.SelectPrefabTool.Page1.Title = Chọn Prefab
+builderTools.legend.SelectPrefabTool.Page1.Description = Trình sửa prefab tạo một môi trường tạm thời để sửa prefab và lưu lại. Nếu bạn thoát trình sửa prefab mà không lưu, thay đổi sẽ mất.
+builderTools.legend.SelectPrefabTool.Page1.SelectingPrefabs = Chọn Prefab:
+builderTools.legend.SelectPrefabTool.Page1.SelectPrefab = Chọn một prefab bằng cách nhấn vào neo (anchor) của nó
+builderTools.legend.SelectPrefabTool.Page1.UnselectPrefab = Bỏ chọn prefab hiện tại
+builderTools.legend.SelectPrefabTool.Page1.EditingPrefabs = Sửa Prefab:
+builderTools.legend.SelectPrefabTool.Page1.OpenSaveUI = Mở giao diện lưu/cài đặt
+builderTools.legend.SelectPrefabTool.Page1.UpdateBoundingBox = Cập nhật hộp giới hạn của prefab theo vùng chọn hiện tại
+builderTools.legend.SelectPrefabTool.Page1.TeleportToPrefab = Mở giao diện dịch chuyển tới prefab
+builderTools.legend.SelectPrefabTool.Page1.SetAnchorTitle = Công Cụ Đặt Neo:
+builderTools.legend.SelectPrefabTool.Page1.SetAnchorDescription = Dùng công cụ Đặt Neo từ túi đồ để đổi vị trí điểm neo của prefab. Điểm neo xác định vị trí prefab được đặt khi spawn.
+builderTools.legend.SelectPrefabTool.Page1.UsefulCommands = Các Lệnh Hữu Ích:
+builderTools.legend.SelectPrefabTool.Page1.KillCommand = /pedit kill - Xóa tất cả thực thể khỏi prefab đang chọn\n\
+/pedit exit - Thoát trình sửa prefab mà không lưu
+
+builderTools.tools.Paste.args.Origin.name = Gốc
+builderTools.tools.Paste.args.Origin.values.Anchor = Neo
+builderTools.tools.Paste.args.Origin.values.Bottom = Dưới
+builderTools.tools.Paste.args.Origin.values.Center = Giữa
+builderTools.tools.Paste.args.Origin.values.Top = Trên
+
+builderTools.legend.EntityTool.Page1.Title = Công Cụ Thực Thể
+builderTools.legend.EntityTool.Page1.Description = Triệu hồi NPC và mô hình vật phẩm, khối, và sinh vật. Chọn, di chuyển, xoay, và đổi tỉ lệ thực thể trong thế giới của bạn.
+builderTools.legend.EntityTool.Page1.SelectingEntities = Chọn Thực Thể:
+builderTools.legend.EntityTool.Page1.SelectEntity = Chọn/cầm thực thể
+builderTools.legend.EntityTool.Page1.FreeMove = Di chuyển tự do (giữ và kéo)
+builderTools.legend.EntityTool.Page1.CancelMovement = Hủy di chuyển và hoàn tác vị trí
+builderTools.legend.EntityTool.Page1.AdjustDistance = Điều chỉnh khoảng cách
+
+builderTools.legend.EntityTool.Page2.Title = Chế Độ Biến Đổi
+builderTools.legend.EntityTool.Page2.TransformModes = Chế Độ Biến Đổi:
+builderTools.legend.EntityTool.Page2.TranslateMode = Vào chế độ dịch chuyển
+builderTools.legend.EntityTool.Page2.RotateMode = Vào chế độ xoay
+builderTools.legend.EntityTool.Page2.RotateHeadMode = Vào chế độ xoay đầu
+builderTools.legend.EntityTool.Page2.FreeMoveMode = Gắn vào con trỏ
+builderTools.legend.EntityTool.Page2.Scale = Đổi tỉ lệ thực thể đã chọn
+
+builderTools.legend.EntityTool.Page3.Title = Hành Động
+builderTools.legend.EntityTool.Page3.EntityActions = Hành Động Thực Thể:
+builderTools.legend.EntityTool.Page3.Clone = Nhân bản thực thể đã chọn
+builderTools.legend.EntityTool.Page3.Remove = Xóa thực thể đã chọn
+builderTools.legend.EntityTool.Page3.Freeze = Bật/Tắt đóng băng thực thể
+builderTools.legend.EntityTool.Page3.MovementOptions = Tùy Chọn Di Chuyển:
+builderTools.legend.EntityTool.Page3.SurfaceLock = Bật/Tắt chế độ khóa bề mặt
+builderTools.legend.EntityTool.Page3.SpawnUI = Giao Diện Triệu Hồi:
+builderTools.legend.EntityTool.Page3.OpenSpawnUI = Mở Giao Diện Triệu Hồi Thực Thể
+
+builderTools.panel.selectedEntity = Thực Thể Đã Chọn
+builderTools.panel.entitySettings = Cài Đặt Công Cụ Thực Thể
+builderTools.panel.noSelection = Chưa chọn thực thể
+builderTools.panel.entityType = Loại
+builderTools.panel.entityModel = Mô Hình
+builderTools.panel.entityName = Tên
+builderTools.panel.entityPosition = Vị Trí
+builderTools.panel.entityRotation = Xoay
+builderTools.panel.entityScale = Tỉ Lệ
+builderTools.panel.entityAllowPickup = Cho Phép Nhặt
+builderTools.panel.entityClone = Nhân Bản
+builderTools.panel.entityRemove = Xóa
+builderTools.panel.entityPin = Ghim Thực Thể
+builderTools.panel.entityUnpin = Bỏ Ghim Thực Thể
+builderTools.panel.surfaceLock = Khóa Bề Mặt
+builderTools.panel.gridSnap = Bắt Lưới
+builderTools.panel.gridSize = Kích Thước Lưới
+
+builderTools.commands.clearEntities.description = Xóa tất cả thực thể trong vùng chọn hiện tại.
+
+builderTools.entityType.npc = NPC
+builderTools.entityType.item = Vật Phẩm
+builderTools.entityType.model = Mô Hình
+builderTools.entityType.unknown = Không Xác Định
+builderTools.entityModel.fallback.npc = NPC #{id}
+builderTools.entityModel.fallback.item = Vật Phẩm #{id}
+builderTools.entityModel.fallback.block = Khối #{id}
+builderTools.entityModel.fallback.unknown = #{id}
+
+builderTools.panel.entityLightEnabled = Bật Ánh Sáng
+builderTools.panel.entityLightColor = Màu Sáng
+builderTools.panel.entityLightRadius = Bán Kính Sáng
+builderTools.panel.npcDebug = NPC Debug
+builderTools.panel.npcState = Trạng Thái
+builderTools.panel.npcHealth = Máu
+builderTools.panel.npcStamina = Thể Lực
+builderTools.panel.npcSpeed = Tốc Độ
+builderTools.panel.npcTarget = Mục Tiêu
+builderTools.panel.npcTarget.none = Không
+# === codex ===
+codex.title = Bách Khoa
+codex.movement = Di Chuyển
+
+codex.mantling = Leo Trèo
+codex.mantling.description = Khi gặp chướng ngại vật cao hơn bạn, tiến về phía trước và nhấn nhảy để leo qua.
+
+codex.sliding = Trượt
+codex.sliding.description = Khi đang chạy nhanh, nhấn phím "Ngồi" để trượt.
+
+codex.rolling = Cuộn Mình
+codex.rolling.description = Khi đang rơi, giữ phím "Ngồi" để cuộn mình và giảm sát thương khi tiếp đất.
+# === confirmQuitOverlay ===
+confirmQuitOverlay.title = Thoát Game
+confirmQuitOverlay.text = Bạn có chắc chắn muốn thoát game không?
+
+confirmQuitOverlay.buttons.returnToGame = Quay Lại Trò Chơi
+confirmQuitOverlay.buttons.quitToDesktop = Quit to Desktop
+# === contentCreation ===
+contentCreation.pageTitle = Công Cụ Sáng Tạo
+
+contentCreation.introText = Đây là trung tâm nơi bạn có thể truy cập các công cụ và editor khác nhau để hỗ trợ việc tạo nội dung trong Hytale.\n\
+\n\
+Chỉ cần chọn một công cụ từ menu bên trên để bắt đầu.
+
+contentCreation.actionButton.toggleBlockEditingTools = Bật/Tắt Công Cụ Sửa Khối
+
+contentCreation.notification.noBlockTargeted = Bạn cần nhắm vào một khối để mở nó trong Asset Editor.
+
+# Blockbench Modals
+contentCreation.modal.blockbench.installRequired.title = Yêu Cầu Cài Đặt Blockbench
+contentCreation.modal.blockbench.installRequired.text = Chúng tôi sử dụng Blockbench để chỉnh sửa mô hình 3D. Có vẻ như bạn chưa cài đặt Blockbench.\n\nChỉ có thể khởi chạy Blockbench từ Hytale nếu bạn cài Blockbench bằng trình cài đặt.\n\nBạn có muốn cài đặt ngay bây giờ từ trang web của họ không?
+contentCreation.modal.blockbench.installRequired.confirm = Cài Đặt Blockbench
+contentCreation.modal.blockbench.pluginRequired.title = Yêu Cầu Plugin Hytale
+contentCreation.modal.blockbench.pluginRequired.text = Có vẻ như bạn đã cài Blockbench, nhưng thiếu plugin Hytale.\n\nVui lòng cài đặt plugin Hytale. Bạn có thể tìm hướng dẫn trên trang web Blockbench.
+contentCreation.modal.blockbench.pluginRequired.confirm = Xem Hướng Dẫn Cài Đặt
+contentCreation.modal.blockbench.launchFailed.title = Khởi Chạy Blockbench Thất Bại
+contentCreation.modal.blockbench.launchFailed.text = Tìm thấy Blockbench trên hệ thống, nhưng không thể khởi chạy.\n\nVui lòng thử mở Blockbench thủ công.
+
+contentCreation.navigation.assets = Assets
+
+contentCreation.navigation.assetEditor = Asset Editor
+contentCreation.navigation.assetEditor.tooltipTitle = Mở Ứng Dụng Asset Editor
+contentCreation.navigation.assetEditor.tooltipDesc = Khởi chạy chương trình bên ngoài cho phép bạn sửa trực tiếp asset cấu hình game.
+contentCreation.navigation.blockbench = Trình Sửa Mô Hình
+contentCreation.navigation.blockbench.tooltipTitle = Mở Ứng Dụng Blockbench (Sửa Mô Hình)
+contentCreation.navigation.blockbench.tooltipDesc = Tạo mô hình và hoạt ảnh riêng cho Hytale.
+contentCreation.navigation.nodeeditor = Asset Node Editor
+contentCreation.navigation.nodeeditor.tooltipTitle = Mở Ứng Dụng Asset Node Editor
+contentCreation.navigation.nodeeditor.tooltipDesc = Sửa asset bằng trình sửa node trực quan.
+contentCreation.navigation.machinima = Machinima
+contentCreation.navigation.machinima.tooltipTitle = Mở Machinima Editor
+contentCreation.navigation.machinima.tooltipDesc = Tạo phim riêng trong Hytale bằng trình sửa Machinima.
+contentCreation.navigation.buildertools = Công Cụ Xây Dựng
+contentCreation.navigation.buildertools.tooltipTitle = Mở Công Cụ Xây Dựng
+contentCreation.navigation.buildertools.tooltipDesc = Công Cụ Sửa Khối (Chọn, Cọ, Điêu Khắc, v.v.)\n\
+\n\
+Sửa đổi khối trong thế giới của bạn với các công cụ tìm thấy trong tab công cụ của túi đồ sáng tạo.
+
+contentCreation.modal.nodeeditor.nonsupported.title = Nền tảng không hỗ trợ
+contentCreation.modal.nodeeditor.nonsupported.text = Node editor hiện chưa hỗ trợ nền tảng của bạn.\n\nHiện tại chúng tôi chỉ hỗ trợ Windows và đang làm việc để mang tính năng này lên mọi nền tảng PC.
+
+contentCreation.navigation.worldtools = Thế Giới
+contentCreation.navigation.worldtools.prefabEditor = Trình Sửa Prefab
+contentCreation.navigation.worldtools.prefabEditor.tooltipTitle = Tạo hoặc sửa prefab trong không gian riêng.
+contentCreation.navigation.worldtools.prefabList = Danh Sách Prefab
+contentCreation.navigation.worldtools.prefabList.tooltipTitle = Liệt kê tất cả prefab người dùng tạo; nhấn để tải vào Công Cụ Dán.
+contentCreation.navigation.worldtools.spawnEntity = Triệu Hồi Thực Thể
+contentCreation.navigation.worldtools.spawnParticle = Triệu Hồi Hạt
+contentCreation.navigation.worldtools.changeModel = Đổi Mô Hình Người Chơi
+contentCreation.navigation.worldtools.tintChunk = Nhuộm Màu Chunk
+contentCreation.navigation.worldtools.instances = Instances
+contentCreation.navigation.worldtools.playSound = Phát Âm Thanh
+contentCreation.navigation.worldtools.playSound.tooltipTitle = Duyệt và phát sự kiện âm thanh.
+contentCreation.navigation.worldtools.importObj = Nhập OBJ
+contentCreation.navigation.worldtools.importObj.tooltipTitle = Chuyển đổi mô hình 3D OBJ sang voxel và sao chép vào bộ nhớ tạm.
+contentCreation.navigation.worldtools.importImage = Nhập Ảnh
+contentCreation.navigation.worldtools.importImage.tooltipTitle = Chuyển đổi ảnh 2D sang tranh khối và sao chép vào bộ nhớ tạm.
+
+contentCreation.navigation.help = Trợ Giúp
+contentCreation.navigation.help.commands = Lệnh
+# === controls ===
+# Timeline Control
+controls.timeline.tooltip.muteTrack = Tắt Tiếng Track
+controls.timeline.tooltip.playPause = Dừng/Tiếp Tục
+controls.timeline.tooltip.stop = Dừng
+controls.timeline.tooltip.addTrack = Thêm Track
+controls.timeline.button.autoRestart = Tự Động Khởi Động Lại
+controls.timeline.tooltip.toggleLoop = Bật/Tắt Lặp
+controls.timeline.label.time = Thời Gian: {time}s
+controls.timeline.label.frame = Khung: {frame}
+controls.timeline.label.duration = Thời Lượng: {duration}
+controls.timeline.label.fps = FPS: {fps}
+controls.timeline.tooltip.keyframe = Khung: {time}
+# === devTools ===
+devTools.tabs.Console = Console
+devTools.tabs.GameInfo = Thông Tin Game
+
+devTools.options = Tùy Chọn
+
+devTools.popupMenu.copyGameInfo = Sao chép thông tin game
+devTools.popupMenu.createDefect = Tạo Báo Cáo Lỗi
+
+devTools.gameStats.popupMenu.editInAssetEditor = Sửa trong Asset Editor
+devTools.gameStats.popupMenu.copyValue = Sao Chép Giá Trị
+
+devTools.logEntry.popupMenu.copyMessage = Sao Chép Tin Nhắn
+
+devTools.gameInfo.sections.Build = Build
+devTools.gameInfo.sections.Hardware = Phần Cứng
+devTools.gameInfo.sections.World = Thế Giới
+devTools.gameInfo.sections.Chunks = Chunk
+devTools.gameInfo.sections.AtlasSizes = Kích Thước Atlas
+devTools.gameInfo.sections.Assets = Asset
+devTools.gameInfo.sections.UI = UI
+devTools.gameInfo.sections.Particles = Hạt
+devTools.gameInfo.sections.Network = Mạng
+
+devTools.gameInfo.keys.Branch = Nhánh
+devTools.gameInfo.keys.Revision = Revision
+devTools.gameInfo.keys.FrameworkVersion = Bản .Net
+
+devTools.gameInfo.keys.GPUVendor = GPU
+devTools.gameInfo.keys.GPURenderer = Renderer GPU
+devTools.gameInfo.keys.GPUVersion = Bản GPU
+devTools.gameInfo.keys.WindowSize = Kích Thước Cửa Sổ
+devTools.gameInfo.keys.ViewportSize = Kích Thước Viewport
+devTools.gameInfo.keys.SceneSize = Kích Thước Cảnh
+
+devTools.gameInfo.keys.Biome = Quần Xã
+devTools.gameInfo.keys.Zone = Khu Vực
+devTools.gameInfo.keys.Environment = Môi Trường
+devTools.gameInfo.keys.Weather = Thời Tiết
+devTools.gameInfo.keys.Entities = Thực Thể
+devTools.gameInfo.keys.AudioEvents = Sự Kiện Âm Thanh
+devTools.gameInfo.keys.SoundEffect = Hiệu Ứng Âm Thanh
+devTools.gameInfo.keys.ViewDistance = Tầm Nhìn
+devTools.gameInfo.keys.Heightmap = Heightmap
+devTools.gameInfo.keys.Tint = Màu Nhuộm
+devTools.gameInfo.keys.Light = Ánh Sáng
+devTools.gameInfo.keys.Music = Nhạc
+devTools.gameInfo.keys.TargetBlock = Khối Mục Tiêu
+devTools.gameInfo.keys.HitBox = Hộp Va Chạm
+devTools.gameInfo.keys.Orientation = Hướng
+devTools.gameInfo.keys.FeetPosition = Vị Trí Chân
+devTools.gameInfo.keys.ChunkPosition = Vị Trí Chunk
+
+devTools.gameInfo.keys.MapAtlasSize = Bản Đồ
+devTools.gameInfo.keys.EntityAtlasSize = Thực Thể
+devTools.gameInfo.keys.IconAtlasSize = Biểu Tượng
+devTools.gameInfo.keys.UIAtlasSize = UI
+devTools.gameInfo.keys.CustomUIAtlasSize = UI Tùy Chỉnh
+
+devTools.gameInfo.keys.ChunksLoaded = Đã Tải
+devTools.gameInfo.keys.ChunksDrawable = Có Thể Vẽ
+devTools.gameInfo.keys.ChunksMax = Tối Đa
+devTools.gameInfo.keys.ChunksQueued = Đang Chờ
+devTools.gameInfo.keys.ChunksRebuilding = Đang Xây Lại
+devTools.gameInfo.keys.ChunksUploadReady = Sẵn Sàng Tải Lên
+devTools.gameInfo.keys.ChunksToUpdate = Cần Cập Nhật
+devTools.gameInfo.keys.ChunksUpToDate = Đã Cập Nhật
+
+devTools.gameInfo.keys.ActivelyReferencedAssets = Tham Chiếu Hoạt Động
+devTools.gameInfo.keys.BuiltInAssets = Tích Hợp
+devTools.gameInfo.keys.CachedAssets = Đã Cache
+
+devTools.gameInfo.keys.UIScale = Tỉ Lệ
+
+devTools.gameInfo.keys.ParticleSystems = Hệ Thống
+devTools.gameInfo.keys.ParticleProxies = Proxies
+devTools.gameInfo.keys.ParticleBlend = Pha Trộn
+devTools.gameInfo.keys.ParticleDistortion = Biến Dạng
+devTools.gameInfo.keys.ParticleErosion = Xói Mòn
+
+devTools.gameInfo.keys.NetworkSent = Đã Gửi
+devTools.gameInfo.keys.NetworkReceived = Đã Nhận
+# === disconnection ===
+disconnection.title.disconnected = Ngắt kết nối khỏi máy chủ
+disconnection.title.failedToConnect = Kết nối máy chủ thất bại
+
+disconnection.button.quitToMainMenu = Thoát về Menu Chính
+disconnection.button.reconnect = Kết Nối Lại
+disconnection.button.reconnect.inProgress = Đang Kết Nối Lại...
+
+disconnection.button.tryAgain = Thử Lại
+disconnection.button.tryAgain.inProgress = Đang Kết Nối...
+
+disconnection.autoConnectingIn = Kết nối trong {seconds}
+
+disconnection.error.unexpectedError = Đã xảy ra lỗi không mong muốn
+disconnection.error.noConnectectionEstablished = Không thể thiết lập kết nối
+# === gameLoadingView ===
+gameLoadingView.hints.constructionThanks = Cảm ơn bạn đã chơi trong khi chúng tôi đang xây dựng!
+gameLoadingView.hints.futureTipsAndTricks = Màn hình này sẽ hiển thị mẹo và thủ thuật giúp bạn trong cuộc phiêu lưu.
+
+gameLoadingView.status.waitingForShutdown = Đang chờ máy chủ tắt...
+gameLoadingView.status.connecting = Đang Kết Nối...
+gameLoadingView.status.connectingP2P = Đang kết nối tới '{name}' của {host}... ({current}/{total})
+gameLoadingView.status.bootingServer = Đang khởi động máy chủ...
+gameLoadingView.status.enterPassword = Nhập mật khẩu máy chủ
+gameLoadingView.status.wrongPassword = Sai mật khẩu. Còn {attempts, plural, one {# lần thử} other {# lần thử}}.
+
+gameLoadingView.password.title = Mật Khẩu Máy Chủ
+gameLoadingView.password.submit = Đăng Nhập
+# === gamePageNavigation ===
+gamePageNavigation.buttons.Inventory = Túi Đồ
+gamePageNavigation.buttons.Map = Bản Đồ
+gamePageNavigation.buttons.ContentCreation = Công Cụ Sáng Tạo
+gamePageNavigation.buttons.ContentCreation.disabledTooltip = Menu sáng tạo chỉ khả dụng trong chế độ Sáng Tạo.
+gamePageNavigation.buttons.ContentCreation.disabledTooltip.title = [TMP] CHẾ ĐỘ SÁNG TẠO
+gamePageNavigation.buttons.ContentCreation.disabledTooltip.description = [TMP] Trong chế độ sáng tạo bạn có quyền truy cập công cụ chỉnh sửa mạnh mẽ. Để chuyển sang chế độ sáng tạo, gõ '/op self' rồi dùng phím tắt 'O'.
+gamePageNavigation.earlyAccess = Early Access
+# === general ===
+general.button.cancel = Hủy
+general.button.confirm = Xác Nhận
+general.button.save = Lưu
+general.button.ok = OK
+general.button.saveChanges = Lưu Thay Đổi
+general.button.discardChanges = Hủy Thay Đổi
+general.button.resetDefaults = Đặt Về Mặc Định
+general.button.close = Đóng
+general.button.back = Quay Lại
+general.button.add = Thêm
+general.button.delete = Xóa
+general.button.remove = Gỡ Bỏ
+general.button.edit = Sửa
+general.button.select = Chọn
+general.button.browse = Duyệt
+
+general.label.loading = Đang tải...
+
+general.searchField.placeholder = Tìm kiếm
+general.filterField.placeholder = Lọc
+
+general.dialog.error.title = Lỗi
+
+general.checkbox.on = Bật
+general.checkbox.off = Tắt
+
+general.gamemodes.adventure = Phiêu Lưu
+general.gamemodes.creative = Sáng Tạo
+
+general.relativeTime.now = Vừa xong
+general.relativeTime.lessThanAMinute = Dưới một phút trước
+general.relativeTime.minute = một phút trước
+general.relativeTime.minutes = {minutes} phút trước
+general.relativeTime.hour = một giờ trước
+general.relativeTime.hours = {hours} giờ trước
+general.relativeTime.day = một ngày trước
+general.relativeTime.days = {days} ngày trước
+general.relativeTime.month = một tháng trước
+general.relativeTime.months = {months} tháng trước
+general.relativeTime.year = một năm trước
+general.relativeTime.years = {years} năm trước
+
+general.chatMessage.failedToSaveScreenshot = Không thể lưu ảnh chụp màn hình!
+general.chatMessage.requestCancelled = Yêu cầu đã bị hủy
+# === hud ===
+hud.playerList.onlinePlayers = Người Chơi Online
+hud.playerList.username = Tên Người Chơi
+hud.playerList.ping = Ping
+
+hud.itemSlotSelector.noItem = Không Có Vật Phẩm
+hud.itemSlotSelector.empty = Trống
+hud.itemSlotSelector.invalidItem = Vật Phẩm Không Hợp Lệ
+
+hud.entityEffects.defaultBuffName = Hiệu Ứng Tốt
+hud.entityEffects.defaultDebuffName = Hiệu Ứng Xấu
+
+hud.portalPanel.title = {name}
+hud.portalPanel.portalLabel = Mảnh Vỡ Của Orbis
+hud.portalPanel.timeUntilBreach = Thời gian đến khi hư không xâm nhập
+hud.portalPanel.timeUntilClose = Thời gian đến khi cổng đóng
+
+hud.inputBindings.inventory = Túi Đồ
+hud.inputBindings.creationTools = Công Cụ Sáng Tạo
+hud.inputBindings.map = Bản Đồ
+hud.inputBindings.rotateBlock = Xoay
+hud.inputBindings.selectBlockVariant = Biến Thể Khối
+
+hud.networkQuality.ping.good = Độ Trễ Thấp (<50ms)
+hud.networkQuality.ping.okay = Độ Trễ Trung Bình (50-100ms) - có thể lag nhẹ.
+hud.networkQuality.ping.poor = Độ Trễ Cao (100-200ms) - có thể gặp lag.
+hud.networkQuality.ping.bad = Độ Trễ Rất Cao (>=200ms) - game có thể chậm hoặc không phản hồi.
+hud.networkQuality.jitter.good = Độ Rung Thấp (<5ms)
+hud.networkQuality.jitter.okay = Độ Rung Trung Bình (5-15ms) - có thể giật nhẹ.
+hud.networkQuality.jitter.poor = Độ Rung Cao (15-30ms) - cảm giác game không mượt.
+hud.networkQuality.jitter.bad = Độ Rung Rất Cao (>=30ms) - thường xuyên lag hoặc giật cục.
+hud.networkQuality.packetLoss.good = Mất Gói Tin Thấp (<0.1%)
+hud.networkQuality.packetLoss.okay = Mất Gói Tin Trung Bình (0.1-1%) - thỉnh thoảng trễ hoặc mất thao tác.
+hud.networkQuality.packetLoss.poor = Mất Gói Tin Cao (1-3%) - một số hành động có thể không được ghi nhận.
+hud.networkQuality.packetLoss.bad = Mất Gói Tin Rất Cao (>=3%) - mất đồng bộ nghiêm trọng hoặc ngắt kết nối.
+
+hud.networkQuality.worldSaving = Đang lưu thế giới
+hud.networkQuality.offlineMode = Chế Độ Offline - Phiên của bạn đã hết hạn. Khởi động lại game để online lại.
+
+hud.sleep.awaiting = {asleep}/{total} người chơi đang ngủ...
+hud.sleep.waitingOn = Đang chờ {who}
+
+hud.chat.openLinkModal.title = Mở Trang Web Ngoài?
+hud.chat.openLinkModal.text = Bạn sắp mở trang web "{url}" trong trình duyệt. \n\
+\n\
+Hãy cẩn thận khi truy cập liên kết từ người chơi khác, đặc biệt nếu họ yêu cầu thông tin cá nhân.\n\
+\n\
+Bạn có chắc chắn muốn tiếp tục?
+hud.chat.openLinkModal.confirm = Mở Trang Web
+# === inventory ===
+inventory.chest.title = Rương
+inventory.chest.tooltip.takeAll = Lấy Hết - Chuyển tất cả vật phẩm từ rương vào túi đồ.
+inventory.chest.tooltip.putAll = Cất Hết - Chuyển tất cả vật phẩm từ túi đồ vào rương.
+inventory.chest.tooltip.quickStack = Xếp Nhanh - Chuyển vật phẩm từ túi đồ vào rương nếu rương đã có loại đó.
+
+inventory.inventory.title = Túi Đồ
+inventory.itemQuantityPopup.title = Chia Nhóm:
+
+inventory.itemLibrary.title = Thư Viện Vật Phẩm
+inventory.itemLibrary.options.title = Tùy Chọn
+inventory.itemLibrary.options.showVariants = Hiện Các Biến Thể
+
+inventory.itemPreview.title = Xem Trước Vật Phẩm
+
+inventory.character.tooltip.togglePocketCrafting = Bật/Tắt Chế Tạo Bỏ Túi
+inventory.character.tooltip.toggleBackpack = Bật/Tắt Ba Lô
+inventory.character.tooltip.lockedBackpack = Mở khóa bằng cách chế tạo Nâng Cấp Ba Lô.
+inventory.character.tooltip.toggleMemories = Bật/Tắt Ký Ức Đã Thu Thập
+inventory.character.tooltip.disabledMemories = [TMP] Ký Ức bị vô hiệu hóa trong ngữ cảnh này.
+inventory.character.tooltip.disabledBackpack = [TMP] Ba Lô bị vô hiệu hóa trong ngữ cảnh này.
+inventory.character.tooltip.lockedMemories = Tìm Đền Thờ Lãng Quên để tìm hiểu thêm.
+inventory.character.tooltip.pocketCraftingDisabled = [TMP] Chế Tạo Bỏ Túi bị vô hiệu hóa trong ngữ cảnh này.
+
+inventory.character.stats.mana = Mana
+inventory.character.stats.health = Máu (HP)
+inventory.character.stats.stamina = Thể Lực
+inventory.character.stats.defense = Phòng Thủ
+inventory.character.stats.stats = Chỉ Số
+
+inventory.crafting.title = Chế Tạo
+inventory.crafting.button.craft = Chế Tạo
+inventory.crafting.button.craft1 = Chế Tạo
+inventory.crafting.button.craft10 = x10
+inventory.crafting.button.craft10.tooltip = Chế Tạo x10
+inventory.crafting.button.craftAll = Tất Cả
+inventory.crafting.button.craftAll.tooltip = Chế Tạo Tất Cả
+inventory.crafting.button.craftX = x{count}
+inventory.crafting.button.crafting = Đang Chế Tạo...
+inventory.crafting.unknownItem = Vật Phẩm Không Xác Định
+
+inventory.crafting.unknownItem.knowledgeRequired = Chưa khám phá công thức
+inventory.crafting.unknownItem.memoriesCountRequired = Tìm <color is="#f1ba50">Đền Thờ Lãng Quên</color> và khôi phục {memories} Ký Ức để mở khóa công thức này!
+inventory.crafting.lockedItem.benchTierLevelRequired = Yêu cầu {benchname} cấp {level}
+
+inventory.bench.tierLevelX = Cấp {level}
+inventory.bench.tierLevelX.requirements = Yêu cầu cấp {level}
+inventory.bench.tierLevelX.upgrade = Nâng cấp lên cấp {level}
+inventory.bench.tier.button.upgrade = Nâng Cấp
+inventory.bench.tier.max = ĐÃ ĐẠT CẤP TỐI ĐA
+
+inventory.crafting.ingredient.tooltip.pullingFromChests = Bạn không đủ nguyên liệu trong túi. Đang dùng vật phẩm từ rương gần đó.
+
+inventory.crafting.options.hideUnknownRecipes = Ẩn công thức chưa biết
+
+inventory.processing.button.turnOn = Bật
+inventory.processing.button.turnOff = Tắt
+inventory.processing.panel.fuel.title = Nhiên Liệu
+inventory.processing.panel.output.title = Đầu Ra
+
+inventory.panel.input.title = Đầu Vào
+
+inventory.itemInfo.title = Thông Tin Vật Phẩm
+inventory.itemInfo.hoverInfo = Di chuột qua vật phẩm để xem thêm thông tin tại đây.
+inventory.itemInfo.itemSet = Bộ Vật Phẩm
+
+inventory.recipesButton = Công Thức
+
+inventory.recipeCataloguePopup.title = Danh Mục Công Thức
+
+inventory.fieldcraft.title = Chế Tạo Bỏ Túi
+
+inventory.storage.filterTooltips.weapons = Chỉ Hiện Vũ Khí
+inventory.storage.filterTooltips.armor = Chỉ Hiện Giáp
+inventory.storage.filterTooltips.blocks = Chỉ Hiện Vật Liệu Xây Dựng
+
+inventory.button.autoSort.tooltip = Sắp Xếp Theo Loại
+inventory.dropdown.autoSortBy = Sắp xếp theo:
+inventory.dropdown.autoSort.types.Name = Tên
+inventory.dropdown.autoSort.types.Type = Loại
+inventory.dropdown.autoSort.types.Rarity = Độ Hiếm
+
+inventory.memories.title = Ký Ức Đã Thu Thập
+
+inventory.action.toggleBuilderTools = Bật/Tắt Công Cụ Xây Dựng
+inventory.action.pickHalf = Lấy Một Nửa
+inventory.action.pickOne = Lấy Một
+inventory.action.smartMove = Chuyển Nhanh
+inventory.action.resize = Đổi Kích Thước
+inventory.action.placeOne = Đặt Một
+inventory.action.resizeMod = Đổi Kích Thước x5
+# === itemTooltip ===
+itemTooltip.resourceType.name = Tài Nguyên: {name}
+itemTooltip.id = ID:
+itemTooltip.utility = Tiện Ích
+itemTooltip.consumable = Tiêu Thụ
+
+itemTooltip.cursed.label = Bị Nguyền Rủa
+itemTooltip.cursed.help = Sống Sót Qua Mảnh Vỡ Để Thanh Tẩy
+
+itemTooltip.stats.Health = Máu
+itemTooltip.stats.Stamina = Thể Lực
+itemTooltip.stats.Mana = Mana
+itemTooltip.stats.Oxygen = Oxy
+itemTooltip.stats.Defense = Phòng Thủ
+itemTooltip.stats.FireResistance = Kháng Lửa
+itemTooltip.stats.WaterResistance = Kháng Nước
+itemTooltip.stats.EarthResistance = Kháng Đất
+itemTooltip.stats.AirResistance = Kháng Khí
+itemTooltip.stats.SignatureEnergy = Năng Lượng Đặc Biệt
+itemTooltip.stats.Ammo = Đạn
+itemTooltip.stats.SignatureCharges = Tích Trữ Đặc Biệt
+
+itemTooltip.damageClass.unknown = Không Xác Định
+itemTooltip.damageClass.light = Đòn Đánh Nhẹ
+itemTooltip.damageClass.charged = Đòn Đánh Mạnh
+itemTooltip.damageClass.signature = Đòn Đánh Đặc Biệt
+
+itemTooltip.increases = Tăng
+itemTooltip.decreases = Giảm
+itemTooltip.modifies = Thay Đổi
+itemTooltip.damageBy = sát thương bởi:
+itemTooltip.resistance = Kháng:
+
+itemTooltip.oneHanded = Một Tay
+itemTooltip.twoHanded = Hai Tay
+# === machinima ===
+machinima.bindings.TogglePause = Dừng/Tiếp Tục
+machinima.bindings.ToggleDisplay = Bật/Tắt Hiển Thị
+machinima.bindings.ToggleCamera = Bật/Tắt Camera
+machinima.bindings.RestartScene = Khởi Động Lại Cảnh
+machinima.bindings.FrameDecrement = Lùi Khung Hình
+machinima.bindings.FrameIncrement = Tiến Khung Hình
+machinima.bindings.FrameTimeDecrease = Giảm Thời Gian Khung
+machinima.bindings.FrameTimeIncrease = Tăng Thời Gian Khung
+machinima.bindings.KeyframeDecrement = Lùi Keyframe
+machinima.bindings.KeyframeIncrement = Tiến Keyframe
+machinima.bindings.PlaybackSpeedDecrease = Giảm Tốc Độ
+machinima.bindings.PlaybackSpeedIncrease = Tăng Tốc Độ
+machinima.bindings.AddKeyframe = Thêm Keyframe
+machinima.bindings.RemoveKeyframe = Xóa Keyframe
+machinima.bindings.EditKeyframe = Sửa Keyframe
+machinima.bindings.OriginAction = Tác Vụ Gốc
+machinima.bindings.CycleSelectionMode = Đổi Chế Độ Chọn
+
+# Header
+machinima.header.placeholder.selectScene = Chọn Cảnh
+machinima.header.button.create = Tạo Mới
+machinima.header.button.delete = Xóa
+machinima.header.button.save = Lưu
+machinima.header.button.settings = Cài Đặt
+machinima.header.button.help = Trợ Giúp
+
+# Modal Titles
+machinima.modal.title.inputBindings = Phím Tắt
+machinima.modal.title.editScene = Sửa Cảnh
+machinima.modal.title.createScene = Tạo Cảnh Mới
+machinima.modal.title.createActor = Tạo Diễn Viên Mới
+machinima.modal.title.editActor = Sửa Diễn Viên
+machinima.modal.title.editKeyframeEvent = Sửa Sự Kiện Keyframe
+machinima.modal.title.addKeyframeSetting = Thêm Cài Đặt Keyframe
+machinima.modal.title.addKeyframeEvent = Thêm Sự Kiện Keyframe
+machinima.modal.title.deleteEvent = Xóa Sự Kiện
+machinima.modal.title.deleteScene = Xóa Cảnh
+
+# Modal Buttons
+machinima.modal.button.close = Đóng
+machinima.modal.button.saveChanges = Lưu Thay Đổi
+machinima.modal.button.createScene = Tạo Cảnh
+machinima.modal.button.createActor = Tạo Diễn Viên
+machinima.modal.button.addSetting = Thêm Cài Đặt
+machinima.modal.button.addEvent = Thêm Sự Kiện
+machinima.modal.button.delete = Xóa
+
+# Modal Messages
+machinima.modal.message.deleteEvent = Bạn có muốn xóa sự kiện '{name}'?
+machinima.modal.message.deleteScene = Bạn có muốn xóa cảnh '{name}'?
+
+# Modal Labels
+machinima.modal.label.name = Tên
+machinima.modal.label.type = Loại
+machinima.modal.label.animationSlot = Khe Hoạt Ảnh
+machinima.modal.label.animationId = ID Hoạt Ảnh
+machinima.modal.label.command = Lệnh
+machinima.modal.label.particleSystem = Hệ Thống Hạt
+machinima.modal.label.targetActor = Diễn Viên Mục Tiêu
+machinima.modal.label.actorType = Loại Diễn Viên
+machinima.modal.label.item = Vật Phẩm
+machinima.modal.label.scale = Tỉ Lệ
+machinima.modal.label.model = Mô Hình
+machinima.modal.label.fieldOfView = Góc Nhìn (FOV)
+machinima.modal.label.lighting = Phát Sáng
+machinima.modal.label.light = Màu Sáng
+
+# Modal Checkboxes
+machinima.modal.checkbox.activateCamera = Kích Hoạt Camera
+
+# Modal Placeholders
+machinima.modal.placeholder.actorName = Tên Diễn Viên
+machinima.modal.placeholder.selectActorType = Chọn Loại Diễn Viên
+machinima.modal.placeholder.selectEvent = Chọn Sự Kiện
+machinima.modal.placeholder.selectItem = Chọn Vật Phẩm
+
+# Keyframe Editor
+machinima.keyframe.tab.settings = Cài Đặt
+machinima.keyframe.tab.events = Sự Kiện
+machinima.keyframe.button.addSetting = Thêm Cài Đặt
+machinima.keyframe.button.addEvent = Thêm Sự Kiện
+machinima.keyframe.button.edit = Sửa
+machinima.keyframe.button.delete = Xóa
+machinima.keyframe.tooltip.deleteEvent = Xóa Sự Kiện
+# === mainMenu ===
+# Navigation
+
+mainMenu.navigation.quit = Thoát
+mainMenu.navigation.settings = Cài Đặt
+mainMenu.navigation.worlds = Chơi Đơn
+mainMenu.navigation.minigames = Minigames
+mainMenu.navigation.servers = Chơi Mạng
+mainMenu.navigation.avatar = Nhân Vật
+mainMenu.navigation.shop = Cửa Hàng
+
+mainMenu.discord.button.label = Tham gia Discord
+mainMenu.discord.button.tooltip = Mở Discord của chúng tôi trên trình duyệt
+
+mainMenu.feedback.button.label = [TMP] Gửi Phản Hồi
+
+# Minigames
+
+mainMenu.minigames.title = Minigames
+mainMenu.minigames.title.appendix = Sắp Ra Mắt!
+
+mainMenu.minigames.wip.title = Đang Phát Triển
+mainMenu.minigames.wip.text = Chế độ này sẽ có mặt trong tương lai
+
+# Shop
+
+mainMenu.shop.title = Các Phiên Bản
+mainMenu.shop.owned = Đã Sở Hữu
+mainMenu.shop.upgrade = Nâng Cấp
+
+# Multiplayer
+
+mainMenu.servers.title = Máy Chủ
+
+mainMenu.servers.groups.recent = Gần Đây
+mainMenu.servers.groups.favorite = Yêu Thích
+mainMenu.servers.groups.friends = Bạn Bè
+mainMenu.servers.groups.all = Tất Cả Máy Chủ
+mainMenu.servers.groups.lan = Mạng LAN
+
+mainMenu.servers.groups.join = Vào Máy Chủ
+mainMenu.servers.groups.homepage = Xem Trang Chủ
+
+mainMenu.servers.lookingForLan = Đang tìm máy chủ mạng LAN...
+mainMenu.servers.connectingToServer = Đang kết nối tới {name}...
+mainMenu.servers.connect = Kết Nối
+mainMenu.servers.connectionAddress = Địa Chỉ Kết Nối
+mainMenu.servers.connectDirectly = Kết Nối Trực Tiếp
+mainMenu.servers.joinViaCode = Vào Bằng Mã
+mainMenu.servers.inviteCode = Mã Mời
+mainMenu.servers.inviteCodePlaceholder = Dán mã mời vào đây...
+mainMenu.servers.join = Tham Gia
+mainMenu.servers.joinViaCode.error.empty = Vui lòng nhập mã mời
+mainMenu.servers.joinViaCode.error.invalidCode = Định dạng mã mời không hợp lệ
+mainMenu.servers.joinViaCode.error.expired = Mã mời này đã hết hạn
+mainMenu.servers.joinViaCode.error.failedToConnect = Không thể kết nối tới bất kỳ địa chỉ khả dụng nào
+mainMenu.servers.joinViaCode.status.connecting = Đang thử các kết nối ứng viên...
+
+mainMenu.servers.noFavoriteServers.title = Chưa Có Máy Chủ
+mainMenu.servers.noFavoriteServers.text = Bạn có thể thêm máy chủ vào danh sách bằng cách nhấn "Thêm Máy Chủ" bên dưới.
+mainMenu.servers.noLanServers.title = Không Tìm Thấy Máy Chủ
+mainMenu.servers.noLanServers.text = Các máy chủ được tìm thấy trong cùng mạng nội bộ sẽ hiện ở đây.
+
+# Online Play Settings
+mainMenu.onlinePlay.title = Chơi Online
+mainMenu.onlinePlay.shareCode = Mã Chia Sẻ
+mainMenu.onlinePlay.shareCode.hintActive = Chia sẻ mã này với bạn bè để họ có thể vào thế giới của bạn bằng 'Vào Bằng Mã' trong menu Máy Chủ.
+mainMenu.onlinePlay.shareCode.hintInactive = Bật 'Cho Phép Người Khác Vào' và nhấn Lưu để lấy mã chia sẻ.
+mainMenu.onlinePlay.shareCode.ipWarning = Cảnh báo: Mã chia sẻ này chứa địa chỉ IP của bạn. Chỉ chia sẻ với người bạn tin tưởng.
+mainMenu.onlinePlay.shareCode.placeholder = Chưa có mã chia sẻ
+mainMenu.onlinePlay.shareCode.copy = Sao Chép
+mainMenu.onlinePlay.setting.allowPlayers = Cho Phép Người Khác Vào
+mainMenu.onlinePlay.setting.password = Mật Khẩu
+mainMenu.onlinePlay.setting.password.placeholder = Không có mật khẩu
+mainMenu.onlinePlay.setting.includePasswordInCode = Kèm Mật Khẩu Trong Mã Chia Sẻ
+mainMenu.onlinePlay.status.copiedToClipboard = Đã sao chép vào bộ nhớ tạm!
+mainMenu.onlinePlay.status.connecting = Đang thiết lập kết nối... Có thể mất vài giây.
+mainMenu.onlinePlay.status.connectedVia = Đã kết nối qua {method}
+mainMenu.onlinePlay.status.failed = Thiết lập kết nối thất bại. Thử lại hoặc kiểm tra tường lửa.
+mainMenu.onlinePlay.natType = Loại NAT: {type}
+mainMenu.onlinePlay.natType.Unknown = Không Xác Định
+mainMenu.onlinePlay.natType.None = Không NAT (Trực Tiếp)
+mainMenu.onlinePlay.natType.NatWithUpnp = Tiêu Chuẩn (UPnP)
+mainMenu.onlinePlay.natType.NatWithoutUpnp = Hạn Chế (Không UPnP)
+mainMenu.onlinePlay.natType.DoubleNat = NAT Kép
+mainMenu.onlinePlay.natType.CarrierGradeNat = NAT Cấp Nhà Mạng (CGNAT)
+mainMenu.onlinePlay.connectionWarning = Cảnh báo: Cấu hình mạng của bạn có thể ngăn người chơi khác kết nối.
+mainMenu.onlinePlay.wipWarning = Đây là tính năng thử nghiệm phụ thuộc nhiều vào môi trường mạng của bạn. Nếu không hoạt động, vui lòng tham khảo bài viết hỗ trợ tại <u><a href="joining-friends">{url}</a></u>.
+
+mainMenu.servers.button.joinServer = Vào Máy Chủ
+mainMenu.servers.button.editServer = Sửa Máy Chủ
+mainMenu.servers.button.addServer = Thêm Máy Chủ
+
+mainMenu.servers.editPopup.addServer = Thêm Máy Chủ
+mainMenu.servers.editPopup.editServer = Sửa Máy Chủ
+mainMenu.servers.editPopup.name = Tên
+mainMenu.servers.editPopup.error.invalidAddress = Vui lòng nhập địa chỉ hợp lệ cho máy chủ
+mainMenu.servers.editPopup.error.invalidName = Vui lòng nhập tên hợp lệ cho máy chủ
+
+mainMenu.servers.name = Tên
+mainMenu.servers.description = Mô Tả
+mainMenu.servers.online = Trực Tuyến
+mainMenu.servers.tags = Thẻ
+mainMenu.servers.rating = Đánh Giá
+mainMenu.servers.ping = Ping
+
+mainMenu.servers.failedToFetch = Không thể tải danh sách máy chủ
+
+mainMenu.servers.details.host = Chủ Key: {host}
+mainMenu.servers.details.languages = Ngôn Ngữ: {languages}
+mainMenu.servers.details.uuid = UUID: {uuid}
+mainMenu.servers.details.online = Trực Tuyến: {online}
+mainMenu.servers.details.branch = Nhánh: {name}
+mainMenu.servers.details.favoriteYes = Yêu Thích: Có
+mainMenu.servers.details.favoriteNo = Yêu Thích: Không
+
+mainMenu.servers.offline.title = Mất Kết Nối
+mainMenu.servers.offline.description.offline = Bạn đang ở chế độ offline.\n\
+    Để chơi mạng, hãy khởi động lại game ở chế độ online.
+mainMenu.servers.offline.description.connecting = Đang kết nối tới máy chủ Hytale, vui lòng thử lại sau...
+mainMenu.servers.offline.description.unavailable = Chơi mạng hiện không khả dụng do sự cố kết nối tới máy chủ Hytale. Thử lại sau hoặc khởi động lại game.
+
+# Worlds
+
+mainMenu.worldType = Thế Giới {worldType}
+mainMenu.worldTypes.adventure = Phiêu Lưu
+mainMenu.worldTypes.creative = Sáng Tạo
+mainMenu.worldTypes.exploration = Khám Phá
+
+mainMenu.worldCreation.creative.mainDescription = Giải phóng tiềm năng và phát triển lãnh địa của bạn với các công cụ sáng tạo mạnh mẽ.
+mainMenu.worlds.creativeModeDescription = Giải phóng tiềm năng và phát triển lãnh địa của bạn với các công cụ sáng tạo mạnh mẽ.
+mainMenu.worlds.selectWorld = Chọn Thế Giới
+mainMenu.worlds.selectWorldAppendix = Chọn một thế giới đã lưu hoặc bắt đầu mới
+mainMenu.worlds.editWorld = Sửa Thế Giới
+mainMenu.worlds.failedToDeleteWorld = Xóa thế giới thất bại
+mainMenu.worlds.settings = Cài Đặt
+mainMenu.worlds.worldName = Tên Thế Giới
+mainMenu.worlds.gamemode = Chế Độ Chơi
+mainMenu.worlds.flatWorld = Thế Giới Phẳng
+mainMenu.worlds.randomWorld = Thế Giới Ngẫu Nhiên
+mainMenu.worlds.creativeMode = Chế Độ Sáng Tạo
+mainMenu.worlds.creativeModeStandard = Tiêu Chuẩn
+mainMenu.worlds.creativeModeHub = Sảnh Sáng Tạo
+mainMenu.worlds.creativeModeGenerated = [TMP] Thế Giới Tạo Sẵn
+mainMenu.worlds.npcSpawning = NPC
+mainMenu.worlds.noNpcSpawning = Không NPC
+mainMenu.worlds.deleteWorld = Xóa Thế Giới
+mainMenu.worlds.deleteWorldConfirmation = Bạn có chắc chắn muốn xóa thế giới "{name}"?
+mainMenu.worlds.openFolder = Mở Thư Mục
+mainMenu.worlds.createWorld = Tạo Thế Giới
+mainMenu.worlds.saveWorldSettings = Lưu Cài Đặt Thế Giới
+mainMenu.worlds.newWorld = Thế Giới Mới
+mainMenu.worlds.worldOptions = Tùy Chọn Thế Giới
+mainMenu.worlds.defaultWorldName = Thế Giới Mới
+mainMenu.worlds.defaultSettings = Cài Đặt Mặc Định
+mainMenu.worlds.customSettings = Cài Đặt Tùy Chỉnh
+mainMenu.worlds.settings.pvp = PvP
+mainMenu.worlds.settings.enabled = Bật
+mainMenu.worlds.settings.disabled = Tắt
+mainMenu.worlds.settings.fallDamage = Sát Thương Rơi
+mainMenu.worlds.settings.pauseTime = Dừng Thời Gian
+mainMenu.worlds.settings.dayNightCycle = [TMP] Chu Kỳ Ngày / Đêm
+mainMenu.worlds.settings.dayDuration = [TMP] Thời Lượng Ban Ngày (giây)
+mainMenu.worlds.settings.nightDuration = [TMP] Thời Lượng Ban Đêm (giây)
+mainMenu.worlds.settings.customTime = [TMP] Thời Gian Tùy Chỉnh
+mainMenu.worlds.settings.applyWorldSettings = Áp Dụng Cài Đặt
+mainMenu.worlds.settings.restoreSettings = Khôi Phục Mặc Định
+mainMenu.worlds.settings.deathPenalty = [TMP] Phạt Khi Chết
+mainMenu.worlds.settings.deathPenalty.tooltip = [TMP] Xác định hình phạt về đồ đạc khi người chơi chết.\n\
+<b><color is="#f1ba50">Không</color></b>: Người chơi không rơi đồ khi chết.\n\
+<b><color is="#f1ba50">Rơi Hết</color></b>: Người chơi rơi toàn bộ đồ khi chết.\n\
+<b><color is="#f1ba50">Rơi Một Phần</color></b>: Người chơi chỉ rơi một số đồ nhất định khi chết.
+mainMenu.worlds.settings.resourceLoss = [TMP] % Mất Tài Nguyên Khi Chết
+mainMenu.worlds.settings.durabilityLoss = [TMP] % Mất Độ Bền Khi Chết
+mainMenu.worlds.settings.deathPenaltyNone = [TMP] Không
+mainMenu.worlds.settings.deathPenaltyDropAll = [TMP] Rơi Hết
+mainMenu.worlds.settings.deathPenaltyPartial = [TMP] Rơi Một Phần
+
+mainMenu.worlds.adventureMode.wip.text = [Không khả dụng trong Early Access]
+mainMenu.worlds.exploartionMode.wip.text = [Bản xem trước Early Access]
+mainMenu.worlds.explorationModeDescription = Khám phá tiếng vọng của Orbis. Xây dựng, chế tạo, sinh tồn, và tìm cách khôi phục những gì đã mất.
+mainMenu.worlds.worldDoesntExist.title = Thế Giới Không Xác Định
+mainMenu.worlds.worldDoesntExist.message = Thế giới bạn cố mở không tồn tại.
+mainMenu.worlds.noModsFound = Không tìm thấy mod nào
+mainMenu.worlds.mods = Mods
+mainMenu.worlds.modType.pack = Gói
+mainMenu.worlds.modType.plugin = Plugin
+
+mainMenu.assetEditor.errorModal.missingDirectory.title = Chọn Thư Mục
+mainMenu.assetEditor.errorModal.missingDirectory.text = Bạn cần chọn đường dẫn assets trước khi dùng trình sửa asset
+mainMenu.assetEditor.errorModal.invalidDirectory.title = Thư Mục Không Hợp Lệ
+mainMenu.assetEditor.errorModal.invalidDirectory.text = Thư mục đã chọn không hợp lệ. Yêu cầu thư mục Common và Server.
+mainMenu.assetEditor.errorModal.openSettingsButton = Mở Cài Đặt
+
+# Early Access Panel
+mainMenu.earlyAccessPanel.title = Tuyên Bố\nEarly Access
+mainMenu.earlyAccessPanel.text = Đây là bản Early Access của Hytale; game vẫn đang được phát triển. Sẽ có thay đổi khi chúng tôi ra mắt bản chính thức.\n\nCảm ơn bạn đã ủng hộ!\n Bản Dịch Được Thực Hiện Bởi DL TEAM & MC-HORIZON
+# === map ===
+map.title = World Map
+
+map.contextMenu.teleport = Dịch Chuyển
+map.contextMenu.selectLocation = Chọn Vị Trí
+map.contextMenu.deselectLocation = Bỏ Chọn Vị Trí
+map.contextMenu.removeMarker = Xóa Đánh Dấu
+
+map.disabled = Vị trí không xác định
+
+map.actions.placeMarker = Đặt Đánh Dấu
+map.actions.zoom = Thu Phóng
+map.actions.playerList = Danh Sách Người Chơi
+
+map.playerList.playerCount = ({players, number})
+map.playerList.playerCountWithMax = ({players, number}/{maxPlayers, number})
+map.playerList.worldOnly = Chỉ Trong Thế Giới
+map.playerList.titleWorld = Người Chơi Thế Giới
+map.playerList.titleServer = Người Chơi Máy Chủ
+map.playerList.inWorld = Người chơi này đang ở trong thế giới của bạn
+
+map.marker.localPlayer = Bạn
+map.marker.targetLocation = Điểm Đến
+# === mediaBrowser ===
+mediaBrowser.popularVideos = Video Phổ Biến
+mediaBrowser.popularStreams = Livestream Phổ Biến
+mediaBrowser.search = Tìm kiếm "{query}"
+mediaBrowser.currentlyPlaying = Đang Phát
+mediaBrowser.live = Trực Tiếp
+
+mediaBrowser.youtube.errors.unreachable = Không thể kết nối YouTube
+mediaBrowser.youtube.errors.requestFailed = Không thể lấy dữ liệu từ YouTube
+
+# === menuOverlay ===
+menuOverlay.buttons.returnToGame = Quay Lại Game
+menuOverlay.buttons.quitToDesktop = Thoát Ra Màn Hình
+menuOverlay.buttons.quitToMainMenu = Về Menu Chính
+menuOverlay.buttons.codex = Bách Khoa Toàn Thư
+menuOverlay.buttons.settings = Cài Đặt
+menuOverlay.buttons.feedback = Gửi Báo Cáo Lỗi
+menuOverlay.buttons.onlinePlay = Chơi Online
+
+# === myAvatar ===
+myAvatar.button.resetOptions = Đặt Lại Avatar
+myAvatar.button.resetClothing = Đặt Lại Quần Áo
+myAvatar.button.randomize = Ngẫu Nhiên
+myAvatar.button.undo = Hoàn Tác
+myAvatar.button.redo = Làm Lại
+myAvatar.button.playEmote = Chạy Hoạt Ảnh
+
+myAvatar.playEmotePopup.title = Chạy Hoạt Ảnh
+
+myAvatar.title = Tùy Chỉnh Nhân Vật
+
+myAvatar.lockProperty = Nhấn để khóa thuộc tính này khi dùng nút Ngẫu Nhiên
+myAvatar.unlockProperty = Nhấn để mở khóa thuộc tính này khi dùng nút Ngẫu Nhiên
+
+myAvatar.synchronizeHairColor.enable = Nhấn để đảm bảo màu tóc được đồng bộ tự động
+myAvatar.synchronizeHairColor.disable = Nhấn để tắt đồng bộ màu tóc tự động
+
+myAvatar.tabs.General = Chung
+myAvatar.tabs.Head = Đầu
+myAvatar.tabs.BodyCharacteristic = Đặc Điểm Cơ Thể
+myAvatar.tabs.Underwear = Đồ Lót
+myAvatar.tabs.Torso = Thân Trên
+myAvatar.tabs.Capes = Áo Choàng
+myAvatar.tabs.Legs = Thân Dưới
+myAvatar.tabs.FacialHair = Râu
+myAvatar.tabs.Eyebrows = Lông Mày
+myAvatar.tabs.Face = Khuôn Mặt
+myAvatar.tabs.Ears = Tai
+myAvatar.tabs.Mouth = Miệng
+myAvatar.tabs.Eyes = Mắt
+myAvatar.tabs.Haircut = Kiểu Tóc
+myAvatar.tabs.Pants = Quần
+myAvatar.tabs.Overpants = Quần Ngoài
+myAvatar.tabs.Undertop = Áo Trong
+myAvatar.tabs.Overtop = Áo Ngoài
+myAvatar.tabs.Shoes = Giày
+myAvatar.tabs.SkinFeature = Đặc Điểm Da
+myAvatar.tabs.HeadAccessory = Phụ Kiện Đầu
+myAvatar.tabs.FaceAccessory = Phụ Kiện Mặt
+myAvatar.tabs.EarAccessory = Phụ Kiện Tai
+myAvatar.tabs.Gloves = Găng Tay
+myAvatar.tabs.Cape = Áo Choàng
+myAvatar.tabs.Emotes = Cảm Xúc
+
+myAvatar.baseProperties.bodyType = Loại Cơ Thể
+myAvatar.baseProperties.skinTone = Màu Da
+myAvatar.baseProperties.options = Tùy Chọn
+
+myAvatar.baseProperties.bodyTypes.masculine = Nam Tính
+myAvatar.baseProperties.bodyTypes.feminine = Nữ Tính
+
+myAvatar.color = Màu Sắc
+
+myAvatar.variant = Tùy Chọn
+
+myAvatar.dropdown.filterBy = Lọc theo:
+
+myAvatar.lockedCosmetics = Phụ Kiện Đã Khóa
+
+myAvatar.unsavedChangesDialog.title = Thay đổi chưa lưu
+myAvatar.unsavedChangesDialog.text = Bạn đã thay đổi Avatar nhưng chưa lưu.
+
+myAvatar.lockedCosmeticDialog.title = Đã Chọn Phụ Kiện Khóa
+myAvatar.lockedCosmeticDialog.text = Bạn đã chọn một phụ kiện yêu cầu phiên bản đặc biệt.\n\nBạn có thể hoàn tác hoặc chọn phụ kiện khác.
+myAvatar.lockedCosmeticDialog.undoButton = Hoàn Tác
+myAvatar.lockedCosmeticDialog.editButton = Sửa Lựa Chọn
+
+myAvatar.failedToSaveDialog.title = Lưu Avatar thất bại!
+myAvatar.failedToSaveDialog.text = Chúng tôi đang gặp sự cố khi lưu avatar của bạn.\n\nVui lòng thử lại sau.
+myAvatar.failedToSaveDialog.button.tryAgain = Thử Lại Ngay
+myAvatar.failedToSaveDialog.button.ok = OK
+
+myAvatar.entitlement.gameFounder.titleSuffix = Dành Riêng Cho Bản Cursebreaker
+myAvatar.entitlement.gameFounder.lockedMessage = Cần bản Cursebreaker để dùng phụ kiện này.
+myAvatar.entitlement.gameFounder.description = Phụ kiện này dành riêng cho phiên bản Cursebreaker của Hytale. Mở khóa bằng cách nâng cấp phiên bản trong Cửa Hàng Hytale.
+
+myAvatar.entitlement.gameDeluxe.titleSuffix = Dành Riêng Cho Bản Supporter
+myAvatar.entitlement.gameDeluxe.lockedMessage = [TMP] Cần bản Supporter để dùng phụ kiện này.
+myAvatar.entitlement.gameDeluxe.description = Phụ kiện này dành riêng cho phiên bản Supporter của Hytale. Mở khóa bằng cách nâng cấp phiên bản trong Cửa Hàng Hytale.
+
+myAvatar.entitlement.gameStandard.titleSuffix = Dành Riêng Cho Bản Early Access Chuẩn
+myAvatar.entitlement.gameStandard.lockedMessage = [TMP] Cần bản Early Access Chuẩn để dùng phụ kiện này.
+myAvatar.entitlement.gameStandard.description = Phụ kiện này dành riêng cho phiên bản Early Access Chuẩn của Hytale. Mở khóa bằng cách nâng cấp phiên bản trong Cửa Hàng Hytale.
+
+myAvatar.entitlement.default.lockedMessage = Bạn không thể dùng phụ kiện này vì nó đang bị khóa.
+
+myAvatar.offline.title = Trình Tạo Avatar Không Khả Dụng
+myAvatar.offline.description.offline = Bạn đang ở chế độ offline.\nĐể dùng trình tạo Avatar, hãy khởi động lại game ở chế độ online.
+myAvatar.offline.description.connecting = Đang kết nối tới máy chủ Hytale, vui lòng thử lại...
+myAvatar.offline.description.unavailable = Trình tạo Avatar hiện không khả dụng do sự cố kết nối tới máy chủ Hytale. Vui lòng thử lại sau hoặc khởi động lại game.
+
+# === settings ===
+settings.title = Cài Đặt
+
+settings.tabs.general = Chung
+settings.tabs.video = Đồ Họa
+settings.tabs.audio = Âm Thanh
+settings.tabs.mouse = Chuột
+settings.tabs.controls = Điều Khiển
+settings.tabs.gameplay = Lối Chơi
+settings.tabs.prototype = Mẫu Thử
+
+settings.groups.mouse = Chuột
+settings.groups.audioOutput = Đầu Ra
+settings.groups.general = Chung
+settings.groups.gameplay = Lối Chơi
+settings.groups.rendering = Kết Xuất
+settings.groups.advancedRendering = Kết Xuất Nâng Cao
+settings.groups.ui = Giao Diện
+settings.groups.development = Phát Triển
+settings.groups.language = Ngôn Ngữ
+settings.groups.options = Tùy Chọn
+settings.groups.controls.movement = Di Chuyển
+settings.groups.controls.actions = Hành Động
+settings.groups.controls.creative = Sáng Tạo
+settings.groups.controls.menus = Menu
+settings.groups.controls.blockPlacement = Đặt Khối
+settings.groups.controls.builderTools = Công Cụ Xây Dựng
+settings.groups.controls.misc = Khác
+settings.groups.controls.debug = Gỡ Lỗi
+settings.groups.builderTools = Công Cụ Xây Dựng
+settings.groups.movement = Di Chuyển
+settings.groups.mantling = Leo Trèo
+settings.groups.camera = Camera
+settings.groups.sprint = Chạy Nhanh
+settings.groups.slide = Trượt
+settings.groups.stamina = Thể Lực
+settings.groups.weaponPullback = Rút Vũ Khí
+settings.groups.entityui = Giao Diện Thực Thể
+settings.groups.playselect = Công Cụ Chọn
+settings.groups.playpaint = Công Cụ Vẽ
+settings.groups.paint = Vẽ
+settings.groups.debug = Gỡ Lỗi
+settings.groups.mounts = Thú Cưỡi
+settings.groups.creativeMode = Chế Độ Sáng Tạo
+settings.groups.pickupLocations = Vị Trí Nhặt Đồ Ưu Tiên
+settings.groups.accessibility = Trợ Năng
+
+settings.percentagePlayGizmoLength = Tỷ lệ chiều rộng cho Gizmo
+settings.minPlaySelectGizmoSize = Kích Thước Gizmo Tối Thiểu
+settings.maxPlaySelectGizmoSize = Kích Thước Gizmo Tối Đa
+
+settings.paintOperationIgnoreHistoryLength = Độ Dài Lịch Sử Bỏ Qua (Play Paint)
+
+# Quick Settings Categories
+settings.category.movementFlight = Di Chuyển & Bay
+settings.category.placementSettings = Cài Đặt Đặt Khối
+settings.category.toolSettings = Cài Đặt Công Cụ
+settings.category.brushSettings = Cài Đặt Cọ
+settings.category.soundSettings = Cài Đặt Âm Thanh
+settings.category.selectionSettings = Cài Đặt Vùng Chọn
+settings.category.uiVisibility = Hiển Thị UI
+settings.category.displayNotifications = Hiển Thị & Thông Báo
+
+# Quick Settings Labels
+settings.noClip = Xuyên Tường (No Clip)
+settings.flightMode = Chế Độ Bay
+settings.flightMode.hover = Lơ Lửng
+settings.flightMode.directional = Theo Hướng
+settings.flightInertia = Quán Tính Bay
+settings.flightSpeedMultiplier = Tốc Độ Di Chuyển
+settings.airPlacement = Đặt Trên Không
+settings.allowNPCDetection = Cho Phép NPC Phát Hiện
+settings.respondToHit = Phản Hồi Khi Bị Đánh
+settings.toolReachDistance = Tầm Xa Công Cụ
+settings.toolDelayMin = Độ Trễ Tối Thiểu
+settings.brushOpacity = Độ Mờ Cọ
+settings.enableBrushShapeRendering = Bật Hiển Thị Dáng Cọ
+settings.brushSoundsEnabled = Âm Thanh Cọ
+settings.brushSoundVolume = Âm Lượng Cọ
+settings.selectionOpacity = Độ Mờ Vùng Chọn
+settings.selectionPanelOpacity = Độ Mờ Bảng Chọn
+settings.displayLegend = Hiển Thị Chú Thích
+settings.showToolNotifications = Hiện Thông Báo Công Cụ
+settings.laserPointerColor = Màu Con Trỏ Laser
+settings.laserPointerColor.description = Mã màu hex mặc định cho công cụ con trỏ laser
+settings.fullbright = Siêu Sáng (Fullbright)
+
+# Quick Settings UI
+settings.dragToReorder = Kéo để sắp xếp
+settings.resetToDefaults = Khôi Phục Mặc Định
+settings.resetToDefaults.tooltip = Đặt lại tất cả cài đặt nhanh về mặc định
+
+settings.resetOptions = Đặt Lại Tùy Chọn
+settings.useSystemLanguage = Dùng Ngôn Ngữ Hệ Thống
+settings.language = Ngôn Ngữ
+settings.language.description = Đặt ngôn ngữ hiển thị cho trò chơi.
+settings.fullscreen = Toàn Màn Hình
+settings.noAuthName = Không Tên Xác Thực
+settings.resolution = Độ Phân Giải
+settings.windowSize = Kích Thước Cửa Sổ
+settings.windowResize = Chọn Để Đổi Kích Thước
+settings.customResolution = Tùy Chỉnh ({size})
+settings.graphicsPreset = Mức Đồ Họa
+settings.graphicsPreset.low = Thấp
+settings.graphicsPreset.low.description = Ưu tiên hiệu năng hơn chất lượng hình ảnh.
+settings.graphicsPreset.medium = Trung Bình
+settings.graphicsPreset.medium.description = Cân bằng giữa chất lượng và hiệu năng.
+settings.graphicsPreset.high = Cao
+settings.graphicsPreset.high.description = Ưu tiên chất lượng hình ảnh hơn hiệu năng.
+settings.graphicsPreset.epic = Siêu Cao
+settings.graphicsPreset.epic.description = Chất lượng tối đa bất chấp hiệu năng.
+settings.graphicsPreset.custom = Tùy Chỉnh
+settings.maximized = Phóng To
+settings.vsync = V-Sync
+settings.vsync.description = Bật V-Sync sẽ giới hạn FPS theo tần số quét màn hình.
+settings.fpsLimit = Giới Hạn FPS
+settings.unlimitedFps = Không Giới Hạn
+settings.viewDistance = Tầm Nhìn
+settings.viewDistance.description = Tầm nhìn quyết định khoảng cách bạn có thể nhìn thấy.
+settings.viewDistance.performanceWarning = Khuyến nghị: 64GB RAM và 16GB VRAM.
+settings.fieldOfView = Góc Nhìn (FOV)
+settings.sprintFovEffect = Hiệu Ứng FOV Khi Chạy
+settings.sprintFovIntensity = Cường Độ FOV Khi Chạy
+settings.viewBobbingEffect = Hiệu Ứng Rung Lắc
+settings.viewBobbingIntensity = Cường Độ Rung Lắc
+settings.cameraShakeEffect = Hiệu Ứng Rung Camera
+settings.firstPersonCameraShakeIntensity = Cường Độ Rung Camera (Góc Nhìn 1)
+settings.thirdPersonCameraShakeIntensity = Cường Độ Rung Camera (Góc Nhìn 3)
+settings.creativeInteractionDistance = Khoảng Cách Tương Tác (Sáng Tạo)
+settings.adventureInteractionDistance = Khoảng Cách Tương Tác (Thường)
+settings.gizmoScaleMultiplier = Tỉ Lệ Gizmo Xoay / Di Chuyển
+settings.laserPointerColor = Màu Con Trỏ Laser Mặc Định
+settings.laserPointerColor.description = Mã màu hex mặc định cho con trỏ laser (vd: #3CFAE6)
+settings.useBlockSubfaces = Dùng Block Subfaces
+settings.displayBlockSubfaces = Hiển Thị Block Subfaces
+settings.displayBlockBoundaries = Hiển Thị Viền Khối
+settings.placeBlocksAtRange = Đặt Khối Từ Xa
+settings.placeBlocksAtRangeInAdventureMode = ---> Ngoài Chế Độ Sáng Tạo
+settings.blockPlacementSupportValidation = Kiểm Tra Hỗ Trợ Đặt Khối
+settings.blockPlacementFluidity = Độ Mượt Đặt Khối (Sáng Tạo)
+settings.resetMouseSensitivityDuration = Thời Gian Hồi Độ Nhạy Chuột
+settings.automaticRenderScale = Tự Động Chỉnh Tí Lệ Render
+settings.automaticRenderScale.description = Có tự động chỉnh tỉ lệ render dựa trên GPU của bạn hay không.
+settings.renderScale = Tỉ Lệ Render
+settings.renderScale.description = Tỉ lệ phần trăm độ phân giải màn hình để render game.
+settings.placementPreview = Xem Trước Đặt Khối
+settings.placementPreview.description = Xác định loại khối nào sẽ hiện bản xem trước khi cầm trên tay.\n\
+<b><color is="#f1ba50">Không</color></b>: Không bao giờ hiện.\n\
+<b><color is="#f1ba50">Tất Cả</color></b>: Hiện cho mọi loại khối.\n\
+<b><color is="#f1ba50">Đa Phần</color></b>: Chỉ hiện cho khối lớn hơn 1 ô.
+settings.placementPreview.none = Không
+settings.placementPreview.all = Tất Cả
+settings.placementPreview.multipart = Đa Phần
+settings.displayCombatText = Hiện Sát Thương
+settings.displayCombatText.description = Có hiển thị số sát thương hay không (nếu server cho phép).
+settings.displayEntityStatBars = Hiện Thanh Máu Thực Thể
+settings.displayEntityStatBars.description = Có hiển thị thanh máu trên đầu thực thể hay không (nếu server cho phép).
+settings.displayNetworkQualityWarnings = Hiện Cảnh Báo Mạng
+settings.displayNetworkQualityWarnings.description = Hiển thị icon cảnh báo khi mạng lag.
+settings.displayInputBindingsOnHud = Hiện Phím Tắt Trên HUD
+settings.displayInputBindingsOnHud.description = Hiển thị các phím chức năng trên màn hình.
+settings.hideHud = Ẩn HUD
+settings.hideHud.description = Ẩn toàn bộ giao diện màn hình.
+settings.hideHotbar = Ẩn Thanh Công Cụ
+settings.hideHotbar.description = Ẩn thanh công cụ và các thành phần liên quan.
+settings.hideCompass = Ẩn La Bàn
+settings.hideCompass.description = Ẩn la bàn.
+settings.hideNotifications = Ẩn Thông Báo
+settings.hideNotifications.description = Ẩn các thông báo nổi.
+settings.hideChat = Ẩn Chat
+settings.hideChat.description = Ẩn khung chat (vẫn nhận tin nhắn).
+settings.hideHeldItem = Ẩn Vật Phẩm Trên Tay
+settings.hideHeldItem.description = Ẩn vật phẩm đang cầm (góc nhìn thứ nhất).
+settings.maxChatMessages = Tin Nhắn Chat Tối Đa
+settings.maxChatMessages.description = Số lượng tin nhắn tối đa được lưu trong khung chat.
+settings.cameraBasedFlying = Bay Theo Hướng Camera
+settings.cameraBasedFlying.description = Xác định cách bay.\n\
+<b><color is="#f1ba50">Bật</color></b>: Bay theo hướng bạn nhìn.\n\
+<b><color is="#f1ba50">Tắt</color></b>: Luôn bay theo phương ngang bất kể hướng nhìn.
+settings.showToolNotifications = Hiện Thông Báo Công Cụ
+settings.cameraShoulder = Vai Camera
+settings.cameraShoulder.left = Trái
+settings.cameraShoulder.right = Phải
+settings.cameraShoulder.description = Đặt góc nhìn qua vai nào ở ngôi thứ 3.
+
+settings.lod = Chi Tiết Thế Giới (LOD)
+settings.lod.lowest = Thấp Nhất
+settings.lod.low = Thấp
+settings.lod.medium = Trung Bình
+settings.lod.high = Cao
+settings.lod.maximum = Tối Đa
+settings.lod.description = Điều chỉnh mức độ chi tiết của thế giới. Mức cao hơn giúp vật thể ở xa rõ hơn, nhưng tốn hiệu năng.
+settings.antialiasing = Khử Răng Cưa
+settings.antialiasing.description = Làm mịn các cạnh của vật thể. Nếu giảm Tỉ Lệ Render, nên bật khử răng cưa cao.
+settings.antialiasing.off = Tắt
+settings.antialiasing.fxaa = Thấp (FXAA)
+settings.antialiasing.taa = Cao (TAA)
+settings.shaderQuality = Chất Lượng Bóng Đổ
+settings.shaderQuality.low = Thấp
+settings.shaderQuality.medium = Trung Bình
+settings.shaderQuality.high = Cao
+settings.shaderQuality.description = Độ phân giải dùng cho ánh sáng và hiệu ứng bóng đổ.
+settings.bloomQuality = Bloom
+settings.bloomQuality.off = Tắt
+settings.bloomQuality.low = Thấp
+settings.bloomQuality.medium = Trung Bình
+settings.bloomQuality.high = Cao
+settings.bloomQuality.description = Bloom tạo hiệu ứng phát sáng quanh nguồn sáng mạnh.
+settings.dofQuality = Độ Sâu Trường Ảnh (DOF)
+settings.dofQuality.off = Tắt
+settings.dofQuality.low = Thấp
+settings.dofQuality.medium = Trung Bình
+settings.dofQuality.high = Cao
+settings.dofQuality.description = Làm mờ vật thể ở xa ngoài tiêu cự.
+settings.useSunshaft = Tia Nắng (Sun Shafts)
+settings.useSunshaft.description = Hiển thị tia nắng xuyên qua tán lá.
+settings.useFoliageFading = Mờ Dần Cây Cối
+settings.useFoliageFading.description = Bật làm mờ cây cối ở xa để giảm hiện tượng nhấp nháy.
+settings.shadowQuality = Chất Lượng Bóng
+settings.shadowQuality.low = Thấp
+settings.shadowQuality.medium = Trung Bình
+settings.shadowQuality.high = Cao
+settings.shadowQuality.description = Điều chỉnh chất lượng bóng thời gian thực.
+settings.particleQuality = Chất Lượng Hạt
+settings.particleQuality.medium = Trung Bình
+settings.particleQuality.high = Cao
+settings.particleQuality.description = Điều chỉnh mật độ và chất lượng hiệu ứng hạt.
+settings.depthBuffer = Độ Chính Xác Depth Buffer
+settings.depthBuffer.low = Thấp
+settings.depthBuffer.high = Cao
+settings.depthBuffer.description = Điều chỉnh độ chính xác chiều sâu hình ảnh. Mức cao giảm hiện tượng nhấp nháy ở xa.
+
+settings.joinCameraPref = Góc Nhìn Mặc Định
+settings.joinCameraPref.description = Góc nhìn ưu tiên khi vào thế giới.\n\
+Server có thể ghi đè cài đặt này!
+settings.joinCameraPref.first = Góc Nhìn Thứ Nhất
+settings.joinCameraPref.third = Góc Nhìn Thứ Ba
+settings.joinCameraPref.lastUsed = Nhớ Lần Cuối Dùng
+
+settings.diagnosticMode = Chế Độ Chẩn Đoán
+settings.diagnosticMode.description = Khuyên dùng cho người tạo nội dung để xem chi tiết lỗi.
+
+settings.useBlockyModelShaderWorkaround = Sửa Lỗi Shader Model Khối
+settings.useBlockyModelShaderWorkaround.description = Trên một số máy Mac dùng NVIDIA, render model sẽ rất chậm nếu không bật cái này. Cần khởi động lại game.
+
+settings.mouseRawInputMode = Chế Độ Nhập Thô (Raw Input)
+settings.mouseInverted = Đảo Ngược Chuột
+settings.mouseXSpeed = Tốc Độ Lên/Xuống
+settings.mouseYSpeed = Tốc Độ Trái/Phải
+settings.invertMouseWheelScrollDirection = Đảo Ngược Cuộn Chuột
+settings.invertMouseWheelScrollDirection.description = Đảo chiều cuộn chuột (dùng khi đổi vật phẩm hotbar).
+settings.outputDevice = Thiết Bị Đầu Ra
+settings.masterVolume = Âm Lượng Tổng
+settings.musicVolume = Âm Lượng Nhạc
+settings.sfxVolume = Âm Lượng Hiệu Ứng
+settings.ambientVolume = Âm Lượng Môi Trường
+settings.uiVolume = Âm Lượng Giao Diện
+settings.outputMode = Chế Độ Đầu Ra
+settings.outputMode.description = Cấu hình kênh âm thanh.\n\
+<b><color is="#f1ba50">Mặc Định</color></b>: Tự động chọn tốt nhất.
+settings.outputMode.default = Mặc Định
+settings.outputMode.stereo = Stereo (Loa)
+settings.outputMode.stereoHrtf = Stereo (Tai Nghe)
+settings.outputMode.mono = Mono
+settings.dynamicUiScaling = Tỉ Lệ UI Động
+settings.uiScale = Tỉ Lệ UI
+
+settings.defaultAudioDevice = Mặc Định
+
+settings.bindingPopup.bind = Gán Phím "{binding}"
+settings.bindingPopup.pressKey = Nhấn phím bất kỳ hoặc Esc để hủy
+settings.bindings.clear = Xóa phím gán hiện tại.
+
+settings.bindings.MoveForwards = Tiến
+settings.bindings.MoveBackwards = Lùi
+settings.bindings.StrafeLeft = Sang Trái
+settings.bindings.StrafeRight = Sang Phải
+settings.bindings.Jump = Nhảy
+settings.bindings.Crouch = Ngồi/Trượt/Cuộn
+settings.bindings.Crouch.description = <b>Trượt</b>: Nhấn khi đang chạy nhanh.\n<b>Cuộn</b>: Nhấn khi đang rơi.
+settings.bindings.Sprint = Chạy Nhanh
+settings.bindings.FlyUp = Bay Lên
+settings.bindings.FlyDown = Bay Xuống
+settings.bindings.Walk = Đi Bộ
+settings.bindings.Chat = Bật Chat
+settings.bindings.ShowPlayerList = Hiện Danh Sách Người Chơi
+settings.bindings.OpenInventory = Mở Túi Đồ
+settings.bindings.OpenMap = Mở Bản Đồ
+settings.bindings.OpenDevTools = Mở Dev Tools
+settings.bindings.DropItem = Vứt Đồ
+settings.bindings.ShowUtilitySlotSelector = Chọn Slot Tiện Ích
+settings.bindings.ToggleBuilderToolsLegend = Bật/Tắt Chú Thích Xây Dựng
+settings.bindings.OpenToolsSettings = Mở Công Cụ Sáng Tạo
+
+settings.bindings.ToolPaintBrush = Công Cụ Cọ Vẽ
+settings.bindings.ToolSculptBrush = Công Cụ Điêu Khắc
+settings.bindings.ToolSelectionTool = Công Cụ Chọn
+settings.bindings.ToolPaste = Công Cụ Dán
+settings.bindings.ToolLine = Công Cụ Đường Thẳng
+
+settings.bindings.SwitchCameraMode = Đổi Góc Nhìn Camera
+settings.bindings.ActivateCameraRotation = Xoay Camera
+settings.bindings.ToggleProfiling = Bật Profiling
+settings.bindings.SwitchHudVisibility = Ẩn/Hiện HUD
+settings.bindings.ToggleFullscreen = Bật/Tắt Toàn Màn Hình
+settings.bindings.Command = Nhập Lệnh
+settings.bindings.Command.description = Mở chat với dấu '/' để nhập lệnh server. Gõ /help để xem danh sách.
+settings.bindings.TakeScreenshot = Chụp Màn Hình
+settings.bindings.IncreaseSpeedMultiplier = Tăng Tốc Độ
+settings.bindings.DecreaseSpeedMultiplier = Giảm Tốc Độ
+settings.bindings.ToggleCreativeCollision = Bật/Tắt Va Chạm Sáng Tạo
+settings.bindings.ToggleFlyCamera = Bật Camera Bay
+settings.bindings.ToggleDebugScreens = Bật Màn Hình Debug
+
+settings.bindings.BlockInteractAction = Tương Tác Khối
+settings.bindings.RotateBlock = Xoay Khối
+settings.bindings.PrimaryItemAction = Hành Động Chính
+settings.bindings.SecondaryItemAction = Hành Động Phụ
+settings.bindings.TertiaryItemAction = Hành Động Thứ Ba
+settings.bindings.PickBlock = Hút Khối (Pick Block)
+settings.bindings.SwitchGameMode = Đổi Chế Độ Chơi
+settings.bindings.ToggleBlockPreview = Bật Xem Trước Khối
+settings.bindings.OpenMachinimaEditor = Mở Machinima Editor
+settings.bindings.OpenBuilderToolsUI = Mở Giao Diện Xây Dựng
+settings.bindings.HotbarSlot1 = Hotbar Slot 1
+settings.bindings.HotbarSlot2 = Hotbar Slot 2
+settings.bindings.HotbarSlot3 = Hotbar Slot 3
+settings.bindings.HotbarSlot4 = Hotbar Slot 4
+settings.bindings.HotbarSlot5 = Hotbar Slot 5
+settings.bindings.HotbarSlot6 = Hotbar Slot 6
+settings.bindings.HotbarSlot7 = Hotbar Slot 7
+settings.bindings.HotbarSlot8 = Hotbar Slot 8
+settings.bindings.HotbarSlot9 = Hotbar Slot 9
+settings.bindings.Ability1ItemAction = Dùng Kỹ Năng 1
+settings.bindings.Ability2ItemAction = Dùng Kỹ Năng 2
+settings.bindings.Ability3ItemAction = Dùng Kỹ Năng 3
+settings.bindings.UndoItemAction = Hoàn Tác (Undo)
+settings.bindings.RedoItemAction = Làm Lại (Redo)
+settings.bindings.AddRemoveFavoriteMaterialItemAction = Thêm/Xóa Vật Liệu Yêu Thích
+settings.bindings.DismountAction = Lên/Xuống Thú Cưỡi
+settings.bindings.AlternatePlaySculptBrushModeModifier = Đổi Chế Độ Điêu Khắc
+settings.bindings.UsePaintModeForBrush = Dùng Chế Độ Vẽ Cho Cọ
+settings.bindings.SelectBlockFromSet = Chọn Khối Từ Bộ
+settings.bindings.PastePreview = Dán Mẫu Xem Trước
+settings.bindings.ToggleFlyCameraControlTarget = Đổi Mục Tiêu Camera Bay
+settings.bindings.ToggleFlyCameraControlTarget.description = Chuyển quyền điều khiển giữa camera và người chơi.
+settings.bindings.PreviousBuilderToolsLegendPage = Trang Trước (Chú Thích)
+settings.bindings.NextBuilderToolsLegendPage = Trang Sau (Chú Thích)
+
+settings.autoJumpObstacle = Tự Động Bước Lên
+settings.autoJumpObstacle.description = Tự động bước lên khối cao 1 đơn vị.
+settings.enableUtilityQuickSwap = Đổi Nhanh Tiện Ích
+settings.enableUtilityQuickSwap.description = Nhấn phím tắt để đổi ngay sang vật phẩm tiện ích tiếp theo.
+settings.enableArachnophobiaMode = Chế Độ Sợ Nhện
+settings.enableArachnophobiaMode.description = Thay thế mô hình nhện bằng con khác (mặc định là cua).\n\n<b><color is="#b32626">Cần quay lại menu chính để áp dụng!</color></b>
+settings.autoJumpGap = Tự Động Nhảy Qua Khe
+settings.builderMode = Chế Độ Xây Dựng
+settings.builderMode.tooltip = Khi bật VÀ ở Sáng Tạo, tắt một số tính năng như hiệu ứng rơi, rung đầu...
+
+settings.mantling = Bật/Tắt Leo Trèo
+settings.minVelocityMantling = Tốc độ Y tối thiểu để leo
+settings.maxVelocityMantling = Tốc độ Y tối đa để leo
+settings.jumpForceSpeedMultiplierStep = Lực nhảy tăng theo cấp tốc độ
+settings.maxJumpForceSpeedMultiplier = Giá trị tối đa cộng thêm vào lực nhảy
+settings.mantlingCameraOffsetY = Offset Y Camera khi leo
+settings.mantleBlockHeight = Chiều cao khối leo
+
+settings.sprintForce = Lực Chạy
+settings.sprintAccelerationDuration = Thời Gian Tăng Tốc
+settings.sprintDecelerationDuration = Thời Gian Giảm Tốc
+settings.sprintAccelerationEasingType = Kiểu Tăng Tốc
+settings.sprintDecelerationEasingType = Kiểu Giảm Tốc
+
+settings.slideDecelerationEasingType = Kiểu Giảm Tốc Trượt
+settings.slideDecelerationDuration = Thời Gian Giảm Tốc Trượt
+
+settings.staminaLowAlertPercent = % Cảnh Báo Thể Lực Thấp
+settings.staminaDebugInfo = Hiện Debug Thể Lực
+
+settings.weaponPullback = Rút Vũ Khí
+settings.itemAnimationsClipGeometry = Cắt Hình Học Hoạt Ảnh Vật Phẩm (Theo Hoạt Ảnh)
+settings.itemsClipGeometry = Cắt Hình Học Vật Phẩm (Theo Vật Phẩm)
+settings.overrideFirstPersonAnimations = Ghi Đè Hoạt Ảnh Góc Nhìn Thứ Nhất
+
+settings.showEntityMarkers = Hiện Đánh Dấu Thực Thể
+
+settings.entityUIMaxEntities = Số Thực Thể Max
+settings.entityUIMaxDistance = Khoảng Cách Max
+settings.entityUIHideDelay = Độ Trễ Ẩn
+settings.entityUIFadeInDuration = Thời Gian Hiện
+settings.entityUIFadeOutDuration = Thời Gian Mờ Dần
+
+settings.mountMinTurnRate = Tốc Độ Xoay Tối Thiểu (Thú Cưỡi)
+settings.mountMinTurnRate.tooltip = Tốc độ xoay tối thiểu của thú cưỡi (độ/giây)
+settings.mountMaxTurnRate = Tốc Độ Xoay Tối Đa (Thú Cưỡi)
+settings.mountMaxTurnRate.tooltip = Tốc độ xoay tối đa của thú cưỡi (độ/giây)
+settings.mountSpeedMinTurnRate = Tốc Độ Xoay Min Theo Vận Tốc
+settings.mountSpeedMinTurnRate.tooltip = Từ vận tốc này trở lên, áp dụng tốc độ xoay tối thiểu (nhanh hơn = xoay chậm hơn)
+settings.mountSpeedMaxTurnRate = Tốc Độ Xoay Max Theo Vận Tốc
+settings.mountSpeedMaxTurnRate.tooltip = Từ vận tốc này trở xuống, áp dụng tốc độ xoay tối đa (nhanh hơn = xoay chậm hơn)
+settings.mountForwardsAccelerationEasingType = Kiểu Tăng Tốc Tiến
+settings.mountForwardsAccelerationEasingType.tooltip = Đường cong easing dùng cho tăng tốc tiến
+settings.mountForwardsDecelerationEasingType = Kiểu Giảm Tốc Tiến
+settings.mountForwardsDecelerationEasingType.tooltip = Đường cong easing dùng cho giảm tốc tiến
+settings.mountBackwardsAccelerationEasingType = Kiểu Tăng Tốc Lùi
+settings.mountBackwardsAccelerationEasingType.tooltip = Đường cong easing dùng cho tăng tốc lùi
+settings.mountBackwardsDecelerationEasingType = Kiểu Giảm Tốc Lùi
+settings.mountBackwardsDecelerationEasingType.tooltip = Đường cong easing dùng cho giảm tốc lùi
+settings.mountForwardsAccelerationDuration = Thời Gian Tăng Tốc Tiến
+settings.mountForwardsAccelerationDuration.tooltip = Thời gian để đạt tốc độ tối đa khi chạy tiến
+settings.mountForwardsDecelerationDuration = Thời Gian Giảm Tốc Tiến
+settings.mountForwardsDecelerationDuration.tooltip = Thời gian để dừng lại sau khi chạy tiến
+settings.mountBackwardsAccelerationDuration = Thời Gian Tăng Tốc Lùi
+settings.mountBackwardsAccelerationDuration.tooltip = Thời gian để đạt tốc độ tối đa khi chạy lùi
+settings.mountBackwardsDecelerationDuration = Thời Gian Giảm Tốc Lùi
+settings.mountBackwardsDecelerationDuration.tooltip = Thời gian để dừng lại sau khi chạy lùi
+settings.mountForcedAccelerationMultiplierSetting = Hệ Số Tăng Tốc Ép Buộc
+settings.mountForcedAccelerationMultiplierSetting.tooltip = Hệ số giảm thời gian tăng tốc khi nhấn phím Chạy Nhanh khi đang chạy
+settings.mountForcedDecelerationMultiplierSetting = Hệ Số Giảm Tốc Ép Buộc
+settings.mountForcedDecelerationMultiplierSetting.tooltip = Hệ số giảm thời gian giảm tốc khi nhấn phím di chuyển ngược chiều
+settings.mountRequireNewInput = Yêu Cầu Nhập Lại Sau Khi Giảm Tốc Ép Buộc
+settings.mountRequireNewInput.tooltip = Liệu bạn có cần nhả và nhấn lại phím di chuyển để đi tiếp sau khi bị ép giảm tốc
+settings.displayTempPrefix = Hiện Thẻ [TMP]
+
+settings.armorItemsPickupLocation = Vật Phẩm Giáp
+settings.armorItemsPickupLocation.description = Vị trí ưu tiên khi nhặt đồ.\n\
+<b><color is="#f1ba50">Hotbar</color></b>: Vào hotbar trước, đầy thì vào túi.\n\
+<b><color is="#f1ba50">Túi Đồ</color></b>: Vào túi trước, đầy thì vào hotbar.
+
+settings.weaponAndToolItemsPickupLocation = Vũ Khí & Công Cụ
+settings.weaponAndToolItemsPickupLocation.description = Vị trí ưu tiên khi nhặt đồ.\n\
+<b><color is="#f1ba50">Hotbar</color></b>: Vào hotbar trước, đầy thì vào túi.\n\
+<b><color is="#f1ba50">Túi Đồ</color></b>: Vào túi trước, đầy thì vào hotbar.
+
+settings.usableItemsPickupLocation = Vật Phẩm Dùng Được
+settings.usableItemsPickupLocation.description = Vị trí ưu tiên khi nhặt đồ.\n\
+<b><color is="#f1ba50">Hotbar</color></b>: Vào hotbar trước, đầy thì vào túi.\n\
+<b><color is="#f1ba50">Túi Đồ</color></b>: Vào túi trước, đầy thì vào hotbar.
+
+settings.solidBlockItemsPickupLocation = Khối Đặc
+settings.solidBlockItemsPickupLocation.description = Vị trí ưu tiên khi nhặt đồ.\n\
+<b><color is="#f1ba50">Hotbar</color></b>: Vào hotbar trước, đầy thì vào túi.\n\
+<b><color is="#f1ba50">Túi Đồ</color></b>: Vào túi trước, đầy thì vào hotbar.
+
+settings.miscItemsPickupLocation = Vật Phẩm Khác
+settings.miscItemsPickupLocation.description = Vị trí ưu tiên khi nhặt đồ.\n\
+<b><color is="#f1ba50">Hotbar</color></b>: Vào hotbar trước, đầy thì vào túi.\n\
+<b><color is="#f1ba50">Túi Đồ</color></b>: Vào túi trước, đầy thì vào hotbar.
+
+settings.pickupLocation.hotbar = Hotbar
+settings.pickupLocation.storage = Túi Đồ
+
+settings.cameraBasedClimbing = Leo Theo Camera
+settings.cameraBasedClimbing.description = Xác định cách leo trèo.\n\
+<b><color is="#f1ba50">Bật</color></b>: Leo theo hướng nhìn.\n\
+<b><color is="#f1ba50">Tắt</color></b>: Luôn leo theo một hướng cố định.
+
+settings.crouchBehavior = Hành Vi Ngồi
+settings.sprintBehavior = Hành Vi Chạy
+settings.walkBehavior = Hành Vi Đi Bộ
+settings.inputMode.hold = Giữ
+settings.inputMode.toggle = Bật/Tắt
+
+settings.resetToDefaultsConfirmationModal.title = Khôi Phục Cài Đặt
+settings.resetToDefaultsConfirmationModal.text = Bạn có chắc chắn muốn khôi phục tất cả cài đặt về mặc định?
+# === timeline ===
+timeline.frame = Khung
+timeline.currentFrame = Khung: {frame, number}
+
+timeline.tabs.properties = Thuộc Tính
+timeline.tabs.events = Sự Kiện
+
+timeline.toolbar.addActor = Thêm Diễn Viên
+timeline.toolbar.restart = Khởi Động Lại ({keybind})
+timeline.toolbar.togglePause = Dừng/Tiếp Tục ({keybind})
+timeline.toolbar.toggleLoop = Bật/Tắt Lặp
+
+
+timeline.events.add = Thêm Sự Kiện
+
+# === Feedback Dialog ===
+feedback.title = Gửi Lỗi hoặc Góp Ý
+feedback.selectType = Bạn muốn gửi gì?
+
+feedback.feedback.title = Gửi Góp Ý
+feedback.feedback.description = Hãy giúp chúng tôi cải thiện Hytale bằng cách chia sẻ suy nghĩ và gợi ý của bạn.
+feedback.feedback.button.label = Góp Ý
+feedback.feedback.button.tooltip = Gửi góp ý
+
+feedback.bugreport.title = Báo Cáo Lỗi
+feedback.bugreport.description = Tìm thấy cái gì đó không ổn? Hãy báo cho chúng tôi để sửa nó.
+feedback.bugreport.button.label = Báo Lỗi
+feedback.bugreport.button.tooltip = Báo cáo một lỗi
+feedback.bugreport.includeLogFile = Kèm file log hiện tại
+
+feedback.type.feedback = Góp Ý
+feedback.type.bugreport = Báo Cáo Lỗi
+
+feedback.warning.abuse = Lạm dụng tính năng báo cáo có thể dẫn đến việc khóa tài khoản.
+
+feedback.field.type = Loại
+feedback.field.summary = Tóm Tắt
+feedback.field.summary.placeholder = Tóm tắt ngắn gọn về lỗi hoặc góp ý
+feedback.field.description = Mô Tả
+feedback.field.description.placeholder = Cung cấp thông tin chi tiết
+feedback.field.attachments = Đính Kèm
+
+feedback.attachments.addScreenshot = Thêm Ảnh Chụp
+feedback.attachments.addLogFile = Thêm File Log
+feedback.attachments.selectScreenshot = Chọn ảnh chụp để đính kèm
+feedback.attachments.selectLogFile = Chọn file log để đính kèm
+
+feedback.submit = Gửi
+feedback.submitting = Đang Gửi...
+
+feedback.error.summaryRequired = Vui lòng nhập tóm tắt
+feedback.error.descriptionRequired = Vui lòng nhập mô tả
+feedback.error.unknown = Đã xảy ra lỗi. Vui lòng thử lại.
+feedback.error.maxAttachments = Bạn chỉ được đính kèm tối đa 3 file
+feedback.error.fileTooLarge = "{file}" quá lớn ({size}MB). Kích thước tối đa là {maxSize}
+feedback.error.invalidFileType = "{file}" không được hỗ trợ. Chỉ chấp nhận file .jpg, .jpeg, .png, và .log
+feedback.error.fileNotFound = Không tìm thấy "{file}"
+feedback.error.fileError = Không thể đọc "{file}"
+
+feedback.success.title = Cảm Ơn!
+feedback.success.feedback = Góp ý của bạn đã được gửi. Chúng tôi rất trân trọng đóng góp của bạn!
+feedback.success.bugreport = Báo cáo lỗi đã được gửi. Chúng tôi sẽ xem xét nó!
+feedback.success.submitMore = Gửi Thêm
+
+bugReportButton.tooltip = Báo Cáo Lỗi hoặc Góp Ý

@@ -1,0 +1,6 @@
+install/
+*.exe
+*.backup
+*.dll
+*.ini
+launcher_settings.json
